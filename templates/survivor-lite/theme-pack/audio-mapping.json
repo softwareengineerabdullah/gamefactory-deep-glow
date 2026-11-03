@@ -1,0 +1,14 @@
+{
+  "_not": "Olay → ses eşleştirmesi (TAHMİNİ). Dinleyip 'dosya' alanını değiştir; yol theme-pack/ köküne göredir. ses: 0-1, aralikMs: aynı olayın en sık çalma aralığı.",
+  "player_shoot": { "dosya": "audio/sfx/impactMetal_light_002.ogg", "ses": 0.25, "aralikMs": 90, "neden": "keskin, kısa metal tık" },
+  "enemy_hit": { "dosya": "audio/sfx/impactPunch_medium_000.ogg", "ses": 0.35, "aralikMs": 60, "neden": "tok, orta yumruk" },
+  "enemy_death": { "dosya": "audio/sfx/impactPunch_heavy_001.ogg", "ses": 0.45, "aralikMs": 70, "neden": "patlayan, ağır darbe" },
+  "pickup_xp": { "dosya": "audio/sfx/pluck_001.ogg", "ses": 0.3, "aralikMs": 45, "neden": "hafif, tatlı tını" },
+  "pickup_coin": { "dosya": "audio/sfx/glass_003.ogg", "ses": 0.5, "aralikMs": 60, "neden": "parlak, madeni para benzeri cam tınısı" },
+  "level_up": { "dosya": "audio/sfx/maximize_006.ogg", "ses": 0.7, "aralikMs": 300, "neden": "yükselen ton (UI Audio'da yükselen ses yok; Interface Sounds'tan)" },
+  "card_select": { "dosya": "audio/ui/click3.ogg", "ses": 0.7, "aralikMs": 100, "neden": "net tıklama" },
+  "button_click": { "dosya": "audio/ui/click1.ogg", "ses": 0.5, "aralikMs": 60, "neden": "yumuşak tık" },
+  "boss_spawn": { "dosya": "audio/sfx/impactBell_heavy_000.ogg", "ses": 0.9, "aralikMs": 1000, "neden": "derin, tehditkâr çan" },
+  "player_death": { "dosya": "audio/sfx/impactGlass_heavy_000.ogg", "ses": 0.8, "aralikMs": 1000, "neden": "dramatik kırılma" },
+  "revive": { "dosya": "audio/sfx/confirmation_002.ogg", "ses": 0.8, "aralikMs": 500, "neden": "parlak, umut veren onay" }
+}

@@ -1,0 +1,995 @@
+{
+  "btn": {
+    "play": "PLAY",
+    "levels": "Levels",
+    "settings": "Settings",
+    "back": "Back",
+    "continue": "Continue",
+    "continueOn": "Continue",
+    "buy": "Buy",
+    "watch": "Watch",
+    "later": "Later",
+    "maybeLater": "Maybe later",
+    "language": "Language",
+    "great": "Awesome!",
+    "cancel": "Cancel",
+    "noThanks": "No, thanks",
+    "claim": "CLAIM",
+    "claimReward": "Claim Reward",
+    "letsGo": "Let's go!",
+    "mainMenu": "Main Menu",
+    "restart": "Restart",
+    "playAgain": "Play Again",
+    "retry": "Try Again",
+    "nextLevel": "Next Level",
+    "toMenu": "Back to menu",
+    "select": "Select",
+    "resetStreak": "Reset streak"
+  },
+  "tab": {
+    "play": "Play",
+    "upgrade": "Upgrade",
+    "collection": "Collection",
+    "quests": "Quests",
+    "daily": "Daily",
+    "pass": "Pass",
+    "challenge": "Chal-\nlenge",
+    "battlePass": "Battle Pass",
+    "soon": "Soon",
+    "new": "NEW",
+    "map": "Map"
+  },
+  "settings": {
+    "music": "Music",
+    "sfx": "Sound FX",
+    "haptics": "Vibration",
+    "on": "On",
+    "off": "Off",
+    "toggle": "{name}: {state}",
+    "languageTitle": "Language",
+    "restore": "Restore purchases",
+    "checking": "Checking…",
+    "processing": "Processing…",
+    "noAdsOwned": "Ad-free ✓",
+    "noAdsThanks": "Thanks! Ads removed.",
+    "restored": "Purchases restored.",
+    "nothingToRestore": "No purchases to restore."
+  },
+  "pause": {
+    "title": "Paused"
+  },
+  "result": {
+    "lose": "Not quite...",
+    "score": "Score: {n}",
+    "allDone": "All levels complete!"
+  },
+  "reward": {
+    "title": "Reward!",
+    "congrats": "Congrats!",
+    "claimed": "Reward claimed!",
+    "newFeature": "NEW FEATURE UNLOCKED!",
+    "newFeatures": "NEW FEATURES UNLOCKED!",
+    "levelUp": "Level Up!",
+    "streakBroken": "Streak lost",
+    "gift": "Gift: {reward}",
+    "newWeapon": "New weapon: {name}!",
+    "doubled": "2x claimed ✓",
+    "packBought": "Pack purchased!",
+    "seasonEnd": "Season {n} ended!",
+    "questDone": "Quest complete!",
+    "chestOpened": "Chest opened!",
+    "firstChestFree": "First chest free!",
+    "wheel": "Wheel prize!",
+    "dayReward": "Day {n} Reward",
+    "tierReward": "Tier {n} reward",
+    "dailyBonus": "Daily Bonus!",
+    "energyPlus": "+1 life",
+    "equipment": "New equipment: {name}"
+  },
+  "cur": {
+    "coin": "coins",
+    "gem": "gems",
+    "energy": "life",
+    "shard": "shards",
+    "charShard": "character shards",
+    "rareWeapon": "rare weapon",
+    "unlocked": "{name} unlocked!",
+    "starPiece": "star shards",
+    "weaponPiece": "weapon shards"
+  },
+  "ad": {
+    "revive": "▶ Watch ad to revive",
+    "reviveFirst": "▶ Watch Ad & Revive",
+    "coin2x": "▶ 2x Coins (ad)",
+    "energy": "▶ Watch ad, +1 life",
+    "energyLeft": "▶ Watch Ad +1 life ({n})",
+    "watchContinue": "▶ Watch & Continue",
+    "loading": "Loading ad…",
+    "preparing": "Preparing ad…",
+    "notReady": "Ad not ready",
+    "noneLeftToday": "No more ads today",
+    "limitToday": "No uses left today",
+    "saveStreak": "▶ Watch ad, save streak",
+    "doubleReward": "▶ Watch ad, 2x reward",
+    "progress": "▶ Watch ad  ({n}/{max})"
+  },
+  "offer": {
+    "uses": "▶ {name}  ({n} left)",
+    "chest": "Daily Chest",
+    "wheel": "Lucky Wheel",
+    "energy": "Life +1",
+    "limited": "LIMITED OFFER",
+    "timeLeft": "{time} left",
+    "once": "One time only!"
+  },
+  "energy": {
+    "refill": "Refill lives",
+    "emptyCta": "Out of lives! Watch an ad for +1 or wait",
+    "emptyHint": "Watch an ad for +1 life, or wait",
+    "filled": "Lives refilled!",
+    "filledBody": "All {max} lives ready — let's play!",
+    "max": "MAX",
+    "runSpent": "Life used (-1)",
+    "full": "Lives full",
+    "empty": "Out of lives",
+    "next": "Next life: {time}",
+    "spent": "-1 life  ·  {n}/{max} left"
+  },
+  "notif": {
+    "livesBody": "You're ready for a new run.",
+    "dailyTitle": "Your daily reward is ready",
+    "dailyBody": "Keep your streak: day {n} reward awaits.",
+    "weeklyTitle": "Last 24 hours of the challenge!",
+    "weeklyBody": "{name} — the reward expires with the week."
+  },
+  "iap": {
+    "removeAds": "Remove Ads",
+    "starterPack": "Starter Pack",
+    "premium": "Unlock Premium",
+    "premiumOn": "Premium unlocked ✓",
+    "premiumSoon": "Premium track coming soon",
+    "failed": "Purchase failed",
+    "price": "Price",
+    "withPrice": "{label} — {price}",
+    "gems": "{n} Gems"
+  },
+  "error": {
+    "connection": "Connection error",
+    "retry": "Try again"
+  },
+  "streak": {
+    "title": "Login Streak",
+    "day": "Day {n}!",
+    "dayShort": "Day {n}",
+    "today": "Today's reward",
+    "tomorrow": "Come back tomorrow: {reward}!",
+    "rareWeapon": "+ rare weapon",
+    "missed": "You missed a day!",
+    "aboutToBreak": "Your {n}-day streak is about to break.\nWatch an ad to save it!",
+    "saved": "Streak saved!",
+    "restarted": "You missed a day, streak restarted",
+    "claimedTag": "CLAIMED",
+    "comeTomorrow": "A new reward awaits tomorrow"
+  },
+  "welcome": {
+    "title": "We missed you!",
+    "body": "You were away {n} days. Here's a gift:"
+  },
+  "ftue": {
+    "nextRun": "After your next run",
+    "runsLater": "In {n} runs",
+    "tomorrow": "Unlocks tomorrow",
+    "daysLater": "In {n} days",
+    "lockedMsg": "{name}: {when}"
+  },
+  "feature": {
+    "yukselt": {
+      "name": "Upgrade",
+      "desc": "Spend coins to get permanently stronger."
+    },
+    "haftalik": {
+      "name": "Weekly Challenge",
+      "desc": "Finish it this week, win a cosmetic."
+    },
+    "koleksiyon": {
+      "name": "Collection",
+      "desc": "Unlock weapons; they show up as cards in runs."
+    },
+    "enerji": {
+      "name": "Lives",
+      "desc": "Each run costs 1 life; 1 refills every 30 min."
+    },
+    "gunluk": {
+      "name": "Daily Reward",
+      "desc": "Log in daily, big prize on day 7."
+    },
+    "gorevler": {
+      "name": "Quests",
+      "desc": "Finish daily quests, earn gems."
+    },
+    "battlepass": {
+      "name": "Battle Pass",
+      "desc": "Season reward track: every run earns XP."
+    },
+    "gacha": {
+      "name": "Chest",
+      "desc": "Open chests: coins, gems, shards. First is free!"
+    },
+    "karakter": {
+      "name": "Characters",
+      "desc": "Unlock characters, each plays differently."
+    },
+    "harita": {
+      "name": "Map",
+      "desc": "Explore chapters and collect 3 stars per level."
+    }
+  },
+  "challenge": {
+    "title": "Challenge",
+    "intro": "New: Weekly\nChallenge!",
+    "win": "win:",
+    "specialCosmetic": "special cosmetic",
+    "deadline": "Finish in {n} days or the reward is gone!",
+    "daysLeft": "{n} days left",
+    "hoursLeft": "Last {n} hours!",
+    "onlyThisWeek": "Reward only this week — miss it and it's gone!",
+    "weekReward": "This week's reward",
+    "cosmeticThisWeek": "Cosmetic · this week only",
+    "claimed": "This week's reward claimed ✓",
+    "worn": "{name} equipped!",
+    "yourCosmetics": "Your cosmetics"
+  },
+  "quests": {
+    "title": "Daily Quests",
+    "newIn": "New quests in {time}",
+    "resetIn": "Resets in {time}",
+    "bonusReady": "Daily Bonus Ready!",
+    "bonusClaimed": "Daily bonus claimed ✓",
+    "claimFirst": "Claim quest rewards first",
+    "completeAll": "Complete all",
+    "bonus": "Bonus: {reward}",
+    "unitMin": "min"
+  },
+  "time": {
+    "hm": "{h}h {m}m",
+    "dhm": "{d}d {h}h {m}m"
+  },
+  "quest": {
+    "run_3": "Complete 3 runs",
+    "kill_10": "Defeat 10 enemies",
+    "boss_1": "Defeat 1 boss",
+    "upgrade_2": "Buy 2 upgrades",
+    "ad_1": "Watch 1 ad",
+    "play_5m": "Play 5 minutes",
+    "weapon_new": "Try a new weapon",
+    "unlock_1": "Unlock 1 collection item",
+    "cards_3": "Pick 3 cards",
+    "char_1": "Switch character once",
+    "g_run": "Complete 3 runs",
+    "g_oldur": "Defeat 10 enemies",
+    "g_boss": "Defeat 1 boss",
+    "h_run": "Complete 15 runs",
+    "h_oldur": "Defeat 1000 enemies",
+    "h_boss": "Defeat 7 bosses"
+  },
+  "weekly": {
+    "boss_10": "Defeat 10 bosses this week",
+    "run_20": "Complete 20 runs this week",
+    "weapons_5": "Use 5 different weapons this week",
+    "kill_50": "Defeat 50 enemies this week"
+  },
+  "cosmetic": {
+    "altin_zirh": "Golden Armor",
+    "kizil_pelerin": "Crimson Cape",
+    "neon_aura": "Neon Aura",
+    "golge": "Shadow",
+    "ates_aurasi": "Fire Aura",
+    "buz_zirhi": "Ice Armor",
+    "yildiz_tozu": "Stardust",
+    "efsane_ejder": "Legendary Dragon",
+    "deniz_kopugu": "Sea Foam",
+    "mercan_zirh": "Coral Armor",
+    "magara_isigi": "Cave Glow",
+    "cukur_parlamasi": "Abyss Glow",
+    "antik_altin": "Ancient Gold",
+    "altin_skin": "Gold Skin",
+    "gumus_skin": "Silver Skin",
+    "neon_skin": "Neon Skin",
+    "karanlik_skin": "Dark Skin",
+    "ates_izi": "Fire Trail",
+    "buz_izi": "Ice Trail",
+    "zehir_izi": "Poison Trail",
+    "yildiz_izi": "Star Trail",
+    "dalga_izi": "Wave",
+    "kum_izi": "Sand",
+    "mercan_izi": "Coral",
+    "kopuk_izi": "Foam",
+    "konfeti": "Confetti",
+    "balon": "Balloons",
+    "yildiz_yagmuru": "Star Rain",
+    "tsunami_zafer": "Tsunami",
+    "kozmik_isik": "Cosmic Light",
+    "zaman_tozu": "Time Dust",
+    "atlantis_taci": "Crown of Atlantis"
+  },
+  "gem_shop_title": "Get Gems",
+  "shop": {
+    "balance": "Your gems",
+    "bonus": "+{n} bonus",
+    "popular": "Most popular",
+    "bestValue": "Best value",
+    "added": "{n} gems added!",
+    "failed": "Purchase failed, try again",
+    "reason": {
+      "iptal": "Cancelled",
+      "hata": "Store error",
+      "magaza_yok": "Couldn't reach the store",
+      "urun_yok": "Item not available",
+      "beklemede": "Awaiting approval"
+    },
+    "separately": "Separately:",
+    "now": "Now: {price}"
+  },
+  "starter": {
+    "valueLine": "This pack is worth {value}!",
+    "onlyNow": "Now only {price}",
+    "title": "Just for you",
+    "discount": "Starter Pack — {n}% off!",
+    "rareWeapon": "Rare weapon",
+    "coin2x": "3 days of 2x coins",
+    "buyNow": "Buy Now",
+    "later": "Later",
+    "oneTime": "One time only · {time} left",
+    "boostActive": "Starter Pack: 2x coins"
+  },
+  "noads": {
+    "active": "Ad-free experience active ✓",
+    "note": "Optional rewarded ads stay available"
+  },
+  "bp": {
+    "seasonName": "Season {n}",
+    "daysLeft": "{n} days left",
+    "levelXp": "Tier {n}  ·  {xp}/{need} XP",
+    "maxLevel": "Max tier!",
+    "endingTitle": "Season ending!",
+    "endingBody": "{n} days left — don't forget your rewards.",
+    "goTo": "Go to Battle Pass",
+    "seasonEndedBody": "Unclaimed rewards were added. Cosmetics are yours to keep!",
+    "newSeason": "Season {n} has begun!",
+    "premiumPitch": "Premium track: {kz} cosmetics (1 legendary) · {coin} coins · {gem} gems · {shard} character shards",
+    "legendary": "Legendary",
+    "cosmetic": "Cosmetic",
+    "seasonLevel": "Season {s}  ·  Tier {n}/{max}",
+    "free": "Free",
+    "premium": "Premium",
+    "locked": "LOCKED"
+  },
+  "hud": {
+    "score": "Score",
+    "next": "Next",
+    "lvlShort": "Lv {n}"
+  },
+  "map": {
+    "chapter": "Chapter {n}",
+    "levelTitle": "Chapter {ch} · Level {n}",
+    "star1": "Complete the level",
+    "star2": "Finish in under {sn} s",
+    "star3": "Take less than {n} damage",
+    "boss": "Boss: {name}",
+    "bossLevel": "Chapter boss: {name}",
+    "locked": "Finish the previous level first",
+    "chapterLocked": "Unlocks after chapter {n}",
+    "chapterDone": "Chapter Complete!",
+    "nextUnlocked": "New chapter unlocked: {name}",
+    "goNext": "Go to chapter {n}",
+    "starReward": "{n}-star reward!",
+    "best": "Best:",
+    "diff": {
+      "kolay": "Easy",
+      "orta": "Medium",
+      "zor": "Hard",
+      "cok_zor": "Very hard",
+      "efsanevi": "Legendary",
+      "kabus": "Nightmare",
+      "imkansiz": "Impossible",
+      "final": "Final"
+    },
+    "cond": {
+      "done": "Completed",
+      "notDone": "Not completed",
+      "time": "Time {v}s (goal {h})",
+      "damage": "Damage {v} (goal {h})"
+    },
+    "totalStarReward": "{n} ★ map reward!",
+    "eliteBoss": "Elite boss: {name}"
+  },
+  "rarity": {
+    "common": "Common",
+    "rare": "Rare",
+    "epic": "Epic",
+    "legendary": "Legendary"
+  },
+  "char": {
+    "details": "View",
+    "level": "Level {n}",
+    "tabLevel": "Level",
+    "tabStars": "Stars",
+    "tabSkills": "Skill Tree",
+    "hp": "Health",
+    "damage": "Damage",
+    "speed": "Speed",
+    "xp": "{xp}/{need} XP",
+    "maxLevel": "Max level!",
+    "levelUpPieces": "Level Up — {n} shards",
+    "pieces": "Star shards: {n}",
+    "m10": "Level 10: special skill slot (4th skills)",
+    "m20": "Level 20: all stats +10%",
+    "m30": "Level 30: ultimate skills",
+    "starUp": "Star Up",
+    "starNeed": "{n}/{need} shards",
+    "starBonus": "Each star: all stats +5%",
+    "star5": "5th star: special golden look",
+    "maxStars": "Max stars!",
+    "branch": {
+      "attack": "Attack",
+      "defense": "Defense",
+      "utility": "Utility"
+    },
+    "skillLevel": "Level {n}/3",
+    "lock": {
+      "onceki": "Unlock the previous skill in this branch first",
+      "seviye10": "Unlocks at character level 10",
+      "seviye30": "Unlocks at character level 30 (ultimate)",
+      "maks": "Maxed ✓",
+      "seviye25": "Unlocks at character level 25"
+    },
+    "payGem": "{n} gems",
+    "payPieces": "{n} shards",
+    "notEnough": "Not enough",
+    "levelUp": "{name} reached level {n}!",
+    "starUpDone": "{n} stars!",
+    "tabSignature": "Signature",
+    "savasci": "Warrior",
+    "okcu": "Archer",
+    "buyucu": "Mage",
+    "ninja": "Ninja",
+    "robot": "Robot",
+    "denizci": "Sailor",
+    "balikci": "Fisher",
+    "deniz_kizi": "Mermaid",
+    "yosun_adam": "Kelp Man",
+    "yengec_adam": "Crab Man",
+    "ahtapot": "Octopus",
+    "deniz_ejderi": "Sea Dragon"
+  },
+  "skill": {
+    "a1": {
+      "name": "Sharp Strike",
+      "desc": "+10% damage per level"
+    },
+    "a2": {
+      "name": "Rapid Fire",
+      "desc": "+15% fire rate per level"
+    },
+    "a3": {
+      "name": "Critical Hit",
+      "desc": "10% chance per level to deal 2x damage"
+    },
+    "a4": {
+      "name": "Blast",
+      "desc": "Defeated enemies deal 12 × level damage around them"
+    },
+    "a5": {
+      "name": "Ultimate: Tsunami",
+      "desc": "Periodically damages every enemy on screen"
+    },
+    "d1": {
+      "name": "Tough Body",
+      "desc": "+20% health per level"
+    },
+    "d2": {
+      "name": "Armor",
+      "desc": "5% less damage taken per level"
+    },
+    "d3": {
+      "name": "Regeneration",
+      "desc": "Regenerates health equal to its level per second"
+    },
+    "d4": {
+      "name": "Shield",
+      "desc": "A shield absorbs one hit; recharges faster per level"
+    },
+    "d5": {
+      "name": "Ultimate: Invincibility",
+      "desc": "3 s of invincibility when health drops below 30%"
+    },
+    "u1": {
+      "name": "Agility",
+      "desc": "+10% speed per level"
+    },
+    "u2": {
+      "name": "Magnet",
+      "desc": "XP pickup range +25% per level"
+    },
+    "u3": {
+      "name": "Treasure Hunter",
+      "desc": "+10% run coins per level"
+    },
+    "u4": {
+      "name": "Extra Card",
+      "desc": "+1 card at run start per level"
+    },
+    "u5": {
+      "name": "Ultimate: Vortex",
+      "desc": "Periodically pulls in all XP on the map"
+    },
+    "a6": {
+      "name": "Lethal Strike",
+      "desc": "3% / 4% / 5% chance to kill instantly (bosses: 1% for 15% of HP)"
+    },
+    "d6": {
+      "name": "Regeneration",
+      "desc": "+2 / +3.5 / +5 health per second"
+    },
+    "u6": {
+      "name": "Treasure Chest",
+      "desc": "1 coin every 10 / 8 / 6 enemies"
+    }
+  },
+  "sig": {
+    "kalkan_duvari": {
+      "name": "Shield Wall",
+      "desc": "Take no damage for {sure} s"
+    },
+    "coklu_ok": {
+      "name": "Multi-Shot",
+      "desc": "3 arrows per shot for {sure} s"
+    },
+    "zincirleme": {
+      "name": "Chain Strike",
+      "desc": "For {sure} s every hit jumps to 3 enemies"
+    },
+    "golge_adim": {
+      "name": "Shadow Step",
+      "desc": "Pass through enemies for {sure} s"
+    },
+    "asiri_yukleme": {
+      "name": "Overload",
+      "desc": "Double damage for {sure} s"
+    },
+    "cooldown": "Cooldown: {n}s",
+    "levels": "Cooldown (level 1 / 2 / 3): {a} · {b} · {c}s",
+    "locked": "Unlocks at character level 15",
+    "howTo": "Tap the button at the bottom left during a run",
+    "hazine_dalgasi": {
+      "name": "Treasure Wave",
+      "desc": "For {sure} s all coins fly to you and count double"
+    },
+    "buyuk_av": {
+      "name": "Big Catch",
+      "desc": "Pulls all XP, double XP for {sure} s"
+    },
+    "siren_sarkisi": {
+      "name": "Siren Song",
+      "desc": "For {sure} s enemies are charmed: slowed and can't attack"
+    },
+    "kok_salma": {
+      "name": "Take Root",
+      "desc": "For {sure} s take 50% less damage and regenerate"
+    },
+    "kiskac": {
+      "name": "Pincer",
+      "desc": "For {sure} s you keep crushing nearby enemies"
+    },
+    "murekkep": {
+      "name": "Ink Cloud",
+      "desc": "Invulnerable for {sure} s, nearby enemies are poisoned"
+    },
+    "tsunami": {
+      "name": "Tsunami",
+      "desc": "A giant wave hits and pushes every enemy on screen"
+    }
+  },
+  "weapon": {
+    "alev_topu": "Fireball",
+    "buz_oku": "Ice Arrow",
+    "yildirim": "Lightning",
+    "zehir_bulutu": "Poison Cloud",
+    "kara_delik": "Black Hole",
+    "alev_bumerangi": "Flame Boomerang",
+    "buz_firtinasi": "Ice Storm",
+    "kara_zehir": "Black Venom",
+    "tabanca": "Pistol",
+    "yay": "Bow",
+    "asa": "Staff",
+    "shuriken": "Shuriken",
+    "lazer": "Laser",
+    "bumerang": "Boomerang",
+    "tas_atici": "Stone Thrower",
+    "uc_disli_yaba": "Trident Fork",
+    "balik_kilcigi": "Fish Bone",
+    "asit_siringasi": "Acid Syringe",
+    "cift_bumerang": "Twin Boomerang",
+    "su_tabancasi": "Water Gun",
+    "lav_firlatici": "Lava Launcher",
+    "ses_dalgasi": "Sound Wave",
+    "mercan_mizragi": "Coral Spear",
+    "zaman_bukumu": "Time Warp",
+    "kiyamet": "Apocalypse",
+    "deniz_ejderi_nefesi": "Sea Dragon Breath"
+  },
+  "wdesc": {
+    "tabanca": "Basic weapon: shoots the nearest enemy",
+    "bumerang": "Orbits you and hits many enemies",
+    "alev_topu": "Slow but explosive, high damage",
+    "buz_oku": "Pierces and slows enemies",
+    "yildirim": "Chain damage from enemy to enemy",
+    "zehir_bulutu": "Poison cloud at the target: area damage",
+    "kara_delik": "Pulls enemies in and crushes them",
+    "alev_bumerangi": "Burns while it spins",
+    "buz_firtinasi": "Freezing chain lightning",
+    "kara_zehir": "Pulls in and poisons",
+    "tas_atici": "Slow, but heavy single-target damage",
+    "uc_disli_yaba": "Melee: sweeps the arc in front and knocks back",
+    "balik_kilcigi": "Very fast, 3 bones at once",
+    "asit_siringasi": "Poisons and slows",
+    "cift_bumerang": "Two boomerangs orbit you",
+    "su_tabancasi": "Rapid fire that pushes enemies back",
+    "lav_firlatici": "Area damage + burn",
+    "ses_dalgasi": "Cone wave: knocks back and stuns",
+    "mercan_mizragi": "High pierce: up to 5 enemies in a row",
+    "zaman_bukumu": "Enemies around you slow by 50%",
+    "kiyamet": "Huge damage to the whole screen every 30 s",
+    "deniz_ejderi_nefesi": "Fire + water: continuous breath cone"
+  },
+  "evo": {
+    "t1": "Glow: new look, +20% damage",
+    "tabanca": {
+      "2": "Piercing rounds",
+      "3": "Explosive rounds (area)",
+      "4": "Ultimate: triple shot",
+      "1": "Glow: new look, +20% damage"
+    },
+    "bumerang": {
+      "1": "Double Boomerang",
+      "2": "Spin speed +50%",
+      "3": "Hits on the way back too",
+      "4": "4 Boomerangs + Blast"
+    },
+    "alev_topu": {
+      "1": "Flame Trail",
+      "2": "Blast area +50%",
+      "3": "Burn damage (DoT)",
+      "4": "Meteor Shower: 3 fireballs at once"
+    },
+    "buz_oku": {
+      "1": "Slow duration +50%",
+      "2": "20% freeze chance",
+      "3": "Frozen enemies shatter (area)",
+      "4": "Ice Storm: covers the screen"
+    },
+    "yildirim": {
+      "1": "Jumps to 2 enemies",
+      "2": "Jumps to 3 enemies",
+      "3": "20% shock: enemy can't attack",
+      "4": "Chain Storm: jumps to 5 enemies"
+    },
+    "zehir_bulutu": {
+      "1": "Area +30%",
+      "2": "Poison damage +50%",
+      "3": "Poison spreads between enemies",
+      "4": "Deadly Cloud: covers the screen"
+    },
+    "kara_delik": {
+      "1": "Pull strength +50%",
+      "2": "Pulled enemies take damage",
+      "3": "Blast: area damage when it ends",
+      "4": "Supergravity: pulls the whole screen"
+    },
+    "tas_atici": {
+      "1": "Fast stone",
+      "2": "Stunning stone",
+      "3": "Rock blast (area)",
+      "4": "Stone rain: triple shot"
+    },
+    "uc_disli_yaba": {
+      "1": "Wide sweep",
+      "2": "Strong knockback",
+      "3": "Long fork",
+      "4": "Double strike"
+    },
+    "balik_kilcigi": {
+      "1": "Five-way shot",
+      "2": "Piercing bones",
+      "3": "Venomous bones",
+      "4": "Bone storm: 40% faster"
+    },
+    "asit_siringasi": {
+      "1": "Stronger acid",
+      "2": "Acid splash (area)",
+      "3": "Acid spreads between enemies",
+      "4": "Triple syringe"
+    },
+    "cift_bumerang": {
+      "1": "Spin speed +30%",
+      "2": "Out and back",
+      "3": "Four boomerangs",
+      "4": "Flaming boomerangs"
+    },
+    "su_tabancasi": {
+      "1": "Pressure: knockback +50%",
+      "2": "Soaked enemies slow down",
+      "3": "Jet: pierces through",
+      "4": "Hose: triple stream"
+    },
+    "lav_firlatici": {
+      "1": "Blast area +30%",
+      "2": "Leaves a lava pool",
+      "3": "Melting lava: burn +80%",
+      "4": "Volcano: 3 targets at once"
+    },
+    "ses_dalgasi": {
+      "1": "Wider wave",
+      "2": "Longer stun",
+      "3": "Far echo",
+      "4": "Shockwave: 360°"
+    },
+    "mercan_mizragi": {
+      "1": "Deeper pierce",
+      "2": "Coral thorn (poison)",
+      "3": "Bursts on every hit",
+      "4": "Spear rain: triple"
+    },
+    "zaman_bukumu": {
+      "1": "Area +30%",
+      "2": "Time freeze: 8% freeze",
+      "3": "Time decay: double damage",
+      "4": "Stop time: 2 s every 12 s"
+    },
+    "kiyamet": {
+      "1": "More often: cooldown −15%",
+      "2": "Ruin: damage +50%",
+      "3": "Ash rain: burn",
+      "4": "Last day: cooldown −30%"
+    },
+    "deniz_ejderi_nefesi": {
+      "1": "Wider cone",
+      "2": "Fiery breath: burn",
+      "3": "Long breath",
+      "4": "Steam storm: slows, +30% damage"
+    }
+  },
+  "wpn": {
+    "levelOf": "Level {n}/20",
+    "at5": "At Lv 5",
+    "at10": "At Lv 10",
+    "at15": "At Lv 15",
+    "at20": "At Lv 20",
+    "levelsAvailable": "{n} level-ups available",
+    "effect": "Special effect",
+    "noEffect": "none (first evolution at Lv 5)",
+    "piecesLevel": "Shards: {n}/{need} (next level)",
+    "piecesEvo": "{n}/{need} shards (to evolve)",
+    "newEvo": "NEW EVOLUTION: {name}!",
+    "select": {
+      "locked": "Unlocks at level 10",
+      "title": "Loadout",
+      "main": "Main weapon",
+      "secondary": "Secondary weapon",
+      "secondaryLater": "Arrives at run level 10",
+      "secondaryReady": "Character Lv 10+: active from the start",
+      "none": "Empty",
+      "start": "Start",
+      "hint": "Tap a slot, then pick a weapon"
+    },
+    "level": "Level {n}/{cap}",
+    "damage": "Damage",
+    "fireRate": "Fire rate",
+    "range": "Range",
+    "perSec": "/s",
+    "levelUp": "Level Up — {n} shards",
+    "evolve": "Evolve — {n} shards",
+    "evolved": "Evolution {n}!",
+    "capReached": "Level {n} cap: evolve to continue",
+    "maxEvo": "Ultimate form!",
+    "fusion": "Fusion",
+    "fuse": "Fuse",
+    "fusionOnly": "Unlocks only via fusion",
+    "owned": "Owned ✓"
+  },
+  "col": {
+    "tabWeapons": "Weapons",
+    "tabFusion": "Fusion",
+    "characters": "Characters",
+    "weapons": "Weapons",
+    "selected": "EQUIPPED",
+    "orAds": "or ▶ {n}/{max}",
+    "shards": "{n}/{max} shards",
+    "newCharsIn": "New characters: {when}",
+    "openChest": "Open Chest · {cost}",
+    "free": "FREE",
+    "odds": "Odds: {list}",
+    "hint": "You play the equipped character; unlocked weapons appear as cards.",
+    "howUnlock": "How do you want to unlock it?",
+    "gemsNeeded": "{n} gems needed",
+    "tabCosmetics": "Cosmetics"
+  },
+  "fusion": {
+    "req": "Needs: {a} + {b} Lv {lvl} (Evo {evo}) · {parca} shards · {gem} gems",
+    "owned": "Unlocked ✓"
+  },
+  "upgrade": {
+    "damage": {
+      "name": "Damage",
+      "desc": "+5 damage per level"
+    },
+    "max_hp": {
+      "name": "Health",
+      "desc": "+10 max health per level"
+    },
+    "start_bonus": {
+      "name": "Starting Card",
+      "desc": "+1 card at run start per level"
+    },
+    "level": "Level {n}/{max}  ·  now +{v}",
+    "max": "MAX",
+    "noCoins": "Not enough coins",
+    "short": "Lv {n}/{max} · {v}",
+    "krit_sans": {
+      "name": "Crit Chance",
+      "desc": "+2% crit chance per level"
+    },
+    "krit_hasar": {
+      "name": "Crit Damage",
+      "desc": "+10% crit damage per level"
+    },
+    "hareket_hizi": {
+      "name": "Move Speed",
+      "desc": "+3% move speed per level"
+    },
+    "xp_kazanim": {
+      "name": "XP Gain",
+      "desc": "+5% XP per level"
+    },
+    "coin_kazanim": {
+      "name": "Coin Gain",
+      "desc": "+5% coins per level"
+    },
+    "baslangic_cani": {
+      "name": "Starting Shield",
+      "desc": "+10 bonus health (shield) per level at run start"
+    },
+    "baslangic_silah": {
+      "name": "Starting Weapon Level",
+      "desc": "Weapons start each run +1 level per level"
+    },
+    "ates_hizi": {
+      "name": "Fire Rate",
+      "desc": "+5% fire rate per level"
+    },
+    "mermi_hizi": {
+      "name": "Projectile Speed",
+      "desc": "+10% projectile speed per level"
+    },
+    "menzil": {
+      "name": "Range",
+      "desc": "+5% range per level"
+    },
+    "sans": {
+      "name": "Luck",
+      "desc": "+5% drop rate per level"
+    },
+    "altin_sans": {
+      "name": "Gold Luck",
+      "desc": "+10% boss loot per level"
+    }
+  },
+  "cos": {
+    "title": "Cosmetics",
+    "owned": "Owned: {n} / {max}",
+    "cat": {
+      "hepsi": "All",
+      "aura": "Aura",
+      "skin": "Skin",
+      "silahIzi": "Trail",
+      "ayakIzi": "Footprint",
+      "zafer": "Victory"
+    },
+    "equip": "Equip",
+    "equipped": "Equipped",
+    "cond": {
+      "stars": "{n} ★ on the map",
+      "chapter": "Chapter {n}: {s} ★",
+      "bpPremium": "Battle Pass premium Lv {n}",
+      "bpFree": "Battle Pass Lv {n}",
+      "chest": "From chests",
+      "weekly": "Weekly challenge"
+    }
+  },
+  "boss": {
+    "phase": "{name} — Phase {n}!",
+    "reborn": "Reborn from the ashes!"
+  },
+  "eq": {
+    "title": "Equipment",
+    "menu": "Equipment",
+    "noSet": "No set bonus — equip 2 pieces of a set",
+    "total": "Total bonus",
+    "inventory": "Inventory",
+    "empty": "No equipment yet. Drops from runs, bosses and quests.",
+    "equippedShort": "Equipped",
+    "level": "Level {n}/10",
+    "setOf": "Set: {name}",
+    "copies": "Same item {n}/3",
+    "equip": "Equip",
+    "unequip": "Unequip",
+    "upgrade": "Upgrade",
+    "needCopies": "You need 3 of the same item to upgrade",
+    "upgraded": "Equipment level {n}!",
+    "hp": "Health",
+    "damage": "Damage",
+    "speed": "Speed",
+    "crit": "Crit",
+    "critDmg": "Crit damage",
+    "slot": {
+      "helmet": "Helmet",
+      "armor": "Armor",
+      "gloves": "Gloves",
+      "boots": "Boots",
+      "necklace": "Necklace",
+      "ring": "Ring"
+    },
+    "reward": "{r} equipment",
+    "revived": "Atlantis set: revived!"
+  },
+  "run": {
+    "equipment": "New equipment: {list}"
+  },
+  "eqset": {
+    "mercan_muhafiz": "Coral Guardian",
+    "dalga_avcisi": "Wave Hunter",
+    "derin_akinti": "Deep Current",
+    "firtina": "Storm",
+    "atlantis": "Atlantis",
+    "kozmik": "Cosmic"
+  },
+  "gacha": {
+    "title": "Chests",
+    "menu": "Chests",
+    "chest": {
+      "common": "Common Chest",
+      "rare": "Rare Chest",
+      "epic": "Epic Chest",
+      "legendary": "Legendary Chest"
+    },
+    "inc": {
+      "pieces": "{n} character shards",
+      "char": "{p}% new character",
+      "charSure": "Guaranteed new character",
+      "wpn": "{p}% new weapon",
+      "wpnSure": "Guaranteed new weapon",
+      "eq": "{p}% {r} equipment"
+    },
+    "pity": "Pity: {n}/{max} ({k} left) · {odul}",
+    "pityChar": "new character",
+    "pityEq": "legendary equipment",
+    "pityHit": "PITY",
+    "open": "Open",
+    "open10": "Open 10x",
+    "notEnough": "Not enough: you need {n} {cur}",
+    "new": "NEW!",
+    "odds": "Odds are listed on each chest. The pity counter resets when you get the rare reward.",
+    "card": {
+      "pieces": "{n} shards",
+      "wpnPieces": "{n} weapon shards"
+    },
+    "kind": {
+      "parca": "Character shards",
+      "yildizParca": "Star shards",
+      "karakter": "Character",
+      "silah": "Weapon",
+      "silahParca": "Weapon shards",
+      "ekipman": "Equipment"
+    }
+  }
+}

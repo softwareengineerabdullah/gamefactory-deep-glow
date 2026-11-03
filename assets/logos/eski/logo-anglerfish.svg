@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#12345a"/><stop offset=".55" stop-color="#0d2238"/><stop offset="1" stop-color="#0A1929"/></radialGradient>
+<linearGradient id="tm" x1="0" y1="380" x2="0" y2="820" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00E5CC"/><stop offset="1" stop-color="#FF6B9D"/></linearGradient>
+<linearGradient id="halka" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E5CC"/><stop offset="1" stop-color="#FF6B9D"/></linearGradient>
+<radialGradient id="isik"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#7ff6e8"/><stop offset=".7" stop-color="#00E5CC" stop-opacity=".5"/><stop offset="1" stop-color="#00E5CC" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="daire"><circle cx="512" cy="512" r="472"/></clipPath>
+</defs>
+<circle cx="512" cy="512" r="490" fill="#0A1929"/>
+<circle cx="512" cy="512" r="472" fill="url(#bg)"/>
+<g clip-path="url(#daire)">
+<g fill="#00E5CC" opacity=".35"><circle cx="250" cy="330" r="10"/><circle cx="790" cy="300" r="14"/><circle cx="770" cy="760" r="8"/><circle cx="230" cy="700" r="7"/></g>
+<path d="M560 428C556 300 700 236 772 320" fill="none" stroke="#00E5CC" stroke-width="16" stroke-linecap="round"/>
+<g filter="url(#glow)">
+<circle cx="784" cy="338" r="110" fill="url(#isik)"/>
+<circle cx="784" cy="338" r="34" fill="#fff"/>
+</g>
+<g filter="url(#glow)">
+<path d="M196 520L300 600L196 680Z" fill="url(#tm)"/>
+<path d="M270 610C270 480 390 412 524 418C652 424 742 494 768 556L640 610L768 664C740 734 650 802 520 802C380 802 270 736 270 610Z" fill="url(#tm)"/>
+</g>
+<path d="M650 582L668 600L686 572L704 598L722 566L740 590L758 560M650 638L668 620L686 648L704 622L722 654L740 630L758 660" fill="none" stroke="#0A1929" stroke-width="12" stroke-linejoin="round"/>
+<circle cx="590" cy="520" r="34" fill="#0A1929"/><circle cx="600" cy="510" r="12" fill="#fff"/>
+<path d="M330 560C350 500 400 470 450 462" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="20" stroke-linecap="round"/>
+</g>
+<circle cx="512" cy="512" r="472" fill="none" stroke="url(#halka)" stroke-width="18"/>
+</svg>

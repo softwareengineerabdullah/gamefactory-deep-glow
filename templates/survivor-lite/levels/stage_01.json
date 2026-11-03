@@ -1,0 +1,11 @@
+{
+  "ad": "Bölge 1: Çayır",
+  "aciklama": "Isınma turu. Kart seç, güçlen.",
+  "sure": 180,
+  "carpan": 1.0,
+  "zemin": [
+    "#1f3b2c",
+    "#244534"
+  ],
+  "bossAd": "Dev Zombi"
+}

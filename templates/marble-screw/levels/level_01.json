@@ -1,0 +1,85 @@
+{
+  "ad": "Seviye 1",
+  "ipucu": "Vidaya dokun ve sök. Tahta düşünce bilyeyi aynı renk kaba sürükle.",
+  "platform": {
+    "gen": 3,
+    "derin": 3
+  },
+  "gorunurKap": 2,
+  "kaplar": [
+    {
+      "renk": "kirmizi",
+      "kapasite": 3
+    },
+    {
+      "renk": "mavi",
+      "kapasite": 3
+    }
+  ],
+  "bilyeler": [
+    {
+      "x": 0,
+      "y": 0,
+      "renk": "kirmizi"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "renk": "mavi"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "renk": "kirmizi"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "renk": "mavi"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "renk": "kirmizi"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "renk": "mavi"
+    }
+  ],
+  "tahtalar": [
+    {
+      "id": "t1",
+      "x": 0,
+      "y": 0,
+      "gen": 3,
+      "derin": 1,
+      "kat": 1,
+      "vidalar": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "t2",
+      "x": 0,
+      "y": 2,
+      "gen": 3,
+      "derin": 1,
+      "kat": 1,
+      "vidalar": [
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ]
+}

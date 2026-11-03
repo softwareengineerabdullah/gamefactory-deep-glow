@@ -1,0 +1,127 @@
+{
+  "ad": "Seviye 2",
+  "ipucu": "Dikkat! Üstünde başka tahta taşıyan tahtanın vidasını sökersen yapı çöker. Yukarıdan başla.",
+  "platform": {
+    "gen": 4,
+    "derin": 3
+  },
+  "gorunurKap": 2,
+  "kaplar": [
+    {
+      "renk": "mavi",
+      "kapasite": 4
+    },
+    {
+      "renk": "kirmizi",
+      "kapasite": 4
+    }
+  ],
+  "bilyeler": [
+    {
+      "x": 0,
+      "y": 0,
+      "renk": "kirmizi"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "renk": "mavi"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "renk": "kirmizi"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "renk": "mavi"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "renk": "mavi"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "renk": "kirmizi"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "renk": "mavi"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "renk": "kirmizi"
+    }
+  ],
+  "tahtalar": [
+    {
+      "id": "t1",
+      "x": 0,
+      "y": 0,
+      "gen": 2,
+      "derin": 1,
+      "kat": 1,
+      "vidalar": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "t2",
+      "x": 2,
+      "y": 0,
+      "gen": 2,
+      "derin": 1,
+      "kat": 1,
+      "vidalar": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "t3",
+      "x": 1,
+      "y": 0,
+      "gen": 2,
+      "derin": 1,
+      "kat": 2,
+      "vidalar": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "t4",
+      "x": 0,
+      "y": 2,
+      "gen": 4,
+      "derin": 1,
+      "kat": 1,
+      "vidalar": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    }
+  ]
+}

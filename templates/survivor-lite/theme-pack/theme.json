@@ -1,0 +1,18 @@
+{
+  "ad": "Neon Zindan",
+  "aciklama": "Survivor Lite görsel teması. Renkler UI Pack gri sprite'larına tint olarak uygulanır.",
+  "renkler": {
+    "birincil": "#FFC83D",
+    "birincilMetin": "#1A1400",
+    "ikincil": "#3B3F7A",
+    "ikincilMetin": "#FFFFFF",
+    "panel": "#12132B",
+    "panelSaydamlik": 0.88,
+    "neon": "#4CC9F0",
+    "neonIkincil": "#F72585",
+    "basari": "#3BD16F",
+    "tehlike": "#E84855"
+  },
+  "buton": { "doku": "ui/buttons/Grey/button_rectangle_depth_flat.png", "kenar": [26, 26, 22, 30] },
+  "panel": { "doku": "ui/panels/Grey/button_square_flat.png", "kenar": [24, 24, 24, 24] }
+}

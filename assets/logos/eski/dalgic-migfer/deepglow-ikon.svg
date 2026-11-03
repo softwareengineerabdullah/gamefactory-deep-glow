@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<radialGradient id="su" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#21414a"/><stop offset=".55" stop-color="#132a32"/><stop offset="1" stop-color="#0a151b"/></radialGradient>
+<radialGradient id="kubbe" cx="36%" cy="30%" r="80%"><stop offset="0" stop-color="#e2c48a"/><stop offset=".45" stop-color="#b48a4e"/><stop offset="1" stop-color="#6b4b27"/></radialGradient>
+<linearGradient id="yaka" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b48a4e"/><stop offset="1" stop-color="#6b4b27"/></linearGradient>
+<radialGradient id="cam" cx="50%" cy="55%" r="55%"><stop offset="0" stop-color="#ffe2a8"/><stop offset=".3" stop-color="#f2b65a"/><stop offset=".75" stop-color="#7a4a1c"/><stop offset="1" stop-color="#2a1a0e"/></radialGradient>
+<radialGradient id="sicak" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f2b65a" stop-opacity=".32"/><stop offset="1" stop-color="#f2b65a" stop-opacity="0"/></radialGradient>
+<radialGradient id="yanCam" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#3a5157"/><stop offset="1" stop-color="#101d22"/></radialGradient>
+<filter id="el" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter>
+<filter id="elYazi" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter>
+<filter id="doku" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="3" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .93  0 0 0 0 .88  0 0 0 0 .78  0 0 0 .55 -.18" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in"/></filter>
+<filter id="pas" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="3" seed="11" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .30  0 0 0 0 .47  0 0 0 0 .42  0 0 0 2.6 -1.45" result="p"/><feComposite in="p" in2="SourceGraphic" operator="in"/></filter>
+<clipPath id="kubbeKes"><circle cx="512" cy="470" r="262"/></clipPath>
+<clipPath id="yakaKes"><path d="M262 700Q512 640 762 700L800 860Q512 900 224 860Z"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#su)"/>
+<path d="M120 -20L210 -20L380 1060L200 1060Z" fill="#ece1c8" opacity=".035"/><path d="M420 -20L510 -20L680 1060L500 1060Z" fill="#ece1c8" opacity=".035"/><path d="M700 -20L790 -20L960 1060L780 1060Z" fill="#ece1c8" opacity=".035"/>
+<path d="M0 900Q260 860 512 890T1024 880V1024H0Z" fill="#081015" opacity=".9"/>
+<g transform="translate(0 20)">
+<circle cx="512" cy="520" r="360" fill="url(#sicak)"/>
+<g filter="url(#el)" stroke="#0e1a21" stroke-linejoin="round" stroke-linecap="round">
+  <!-- göğüslük (corselet) -->
+  <path d="M262 700Q512 640 762 700L800 860Q512 900 224 860Z" fill="url(#yaka)" stroke-width="12"/>
+  <rect x="224" y="640" width="576" height="260" fill="#5f8a7e" filter="url(#pas)" clip-path="url(#yakaKes)" stroke="none" opacity=".55"/>
+  <path d="M250 786Q512 740 774 786" fill="none" stroke-width="7" opacity=".7"/>
+  <circle cx="300" cy="825" r="11" fill="#e2c48a" stroke-width="4"/><circle cx="380" cy="820" r="11" fill="#e2c48a" stroke-width="4"/><circle cx="460" cy="815" r="11" fill="#e2c48a" stroke-width="4"/><circle cx="564" cy="815" r="11" fill="#e2c48a" stroke-width="4"/><circle cx="644" cy="820" r="11" fill="#e2c48a" stroke-width="4"/><circle cx="724" cy="825" r="11" fill="#e2c48a" stroke-width="4"/>
+  <!-- kubbe -->
+  <circle cx="512" cy="470" r="262" fill="url(#kubbe)" stroke-width="13"/>
+  <rect x="250" y="208" width="524" height="524" fill="#5f8a7e" filter="url(#pas)" clip-path="url(#kubbeKes)" stroke="none" opacity=".55"/>
+  <path d="M330 300Q380 236 470 222" fill="none" stroke="#ece1c8" stroke-width="16" opacity=".55"/>
+  <!-- tepe valfi -->
+  <path d="M482 214V178H542V214" fill="url(#yaka)" stroke-width="10"/><rect x="470" y="160" width="84" height="24" rx="6" fill="#e2c48a" stroke-width="9"/>
+  <!-- yan camlar -->
+  <ellipse cx="300" cy="490" rx="54" ry="78" fill="#b48a4e" stroke-width="10"/><ellipse cx="300" cy="490" rx="34" ry="56" fill="url(#yanCam)" stroke-width="7"/>
+  <ellipse cx="724" cy="490" rx="54" ry="78" fill="#b48a4e" stroke-width="10"/><ellipse cx="724" cy="490" rx="34" ry="56" fill="url(#yanCam)" stroke-width="7"/>
+  <!-- ön cam: pirinç çerçeve + civatalar + sıcak ışık + ızgara -->
+  <circle cx="512" cy="500" r="158" fill="#b48a4e" stroke-width="12"/>
+  <circle cx="512" cy="500" r="158" fill="none" stroke="#e2c48a" stroke-width="6" opacity=".6" transform="translate(-4 -4)"/>
+  <circle cx="512" cy="500" r="118" fill="url(#cam)" stroke-width="10"/>
+  <path d="M440 430Q470 404 510 398" fill="none" stroke="#fff3d6" stroke-width="12" opacity=".7"/>
+  <path d="M394 500H630M512 382V618" stroke-width="14"/>
+  <path d="M394 500H630M512 382V618" stroke="#b48a4e" stroke-width="6"/>
+</g>
+<circle cx="639.5" cy="552.8" r="9" fill="#e2c48a" stroke="#0e1a21" stroke-width="4"/><circle cx="564.8" cy="627.5" r="9" fill="#e2c48a" stroke="#0e1a21" stroke-width="4"/><circle cx="459.2" cy="627.5" r="9" fill="#e2c48a" stroke="#0e1a21" stroke-width="4"/><circle cx="384.5" cy="552.8" r="9" fill="#e2c48a" stroke="#0e1a21" stroke-width="4"/><circle cx="384.5" cy="447.2" r="9" fill="#e2c48a" stroke="#0e1a21" stroke-width="4"/><circle cx="459.2" cy="372.5" r="9" fill="#e2c48a" stroke="#0e1a21" stroke-width="4"/><circle cx="564.8" cy="372.5" r="9" fill="#e2c48a" stroke="#0e1a21" stroke-width="4"/><circle cx="639.5" cy="447.2" r="9" fill="#e2c48a" stroke="#0e1a21" stroke-width="4"/>
+<g fill="none" stroke="#ece1c8" stroke-width="4" opacity=".55">
+  <circle cx="560" cy="130" r="12"/><circle cx="590" cy="88" r="8"/><circle cx="570" cy="52" r="5"/>
+</g></g>
+<rect width="1024" height="1024" fill="#000" filter="url(#doku)" opacity=".35"/>
+</svg>

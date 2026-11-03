@@ -1,0 +1,230 @@
+{
+  "ad": "Seviye 5",
+  "platform": {
+    "gen": 5,
+    "derin": 4
+  },
+  "gorunurKap": 3,
+  "kaplar": [
+    {
+      "renk": "mavi",
+      "kapasite": 4
+    },
+    {
+      "renk": "kirmizi",
+      "kapasite": 4
+    },
+    {
+      "renk": "sari",
+      "kapasite": 4
+    }
+  ],
+  "bilyeler": [
+    {
+      "x": 4,
+      "y": 2,
+      "renk": "kirmizi"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "renk": "sari"
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "renk": "kirmizi"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "renk": "sari"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "renk": "kirmizi"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "renk": "mavi"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "renk": "mavi"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "renk": "sari"
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "renk": "kirmizi"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "renk": "sari"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "renk": "mavi"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "renk": "mavi"
+    }
+  ],
+  "tahtalar": [
+    {
+      "id": "t1",
+      "x": 1,
+      "y": 1,
+      "gen": 1,
+      "derin": 2,
+      "kat": 1,
+      "vidalar": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "t2",
+      "x": 3,
+      "y": 1,
+      "gen": 1,
+      "derin": 2,
+      "kat": 1,
+      "vidalar": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "t3",
+      "x": 2,
+      "y": 1,
+      "gen": 1,
+      "derin": 3,
+      "kat": 1,
+      "vidalar": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "t4",
+      "x": 2,
+      "y": 0,
+      "gen": 2,
+      "derin": 1,
+      "kat": 1,
+      "vidalar": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "t5",
+      "x": 4,
+      "y": 2,
+      "gen": 1,
+      "derin": 2,
+      "kat": 1,
+      "vidalar": [
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "t6",
+      "x": 1,
+      "y": 2,
+      "gen": 3,
+      "derin": 1,
+      "kat": 2,
+      "vidalar": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "t7",
+      "x": 1,
+      "y": 1,
+      "gen": 2,
+      "derin": 1,
+      "kat": 2,
+      "vidalar": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "t8",
+      "x": 3,
+      "y": 0,
+      "gen": 1,
+      "derin": 2,
+      "kat": 2,
+      "vidalar": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "t9",
+      "x": 2,
+      "y": 1,
+      "gen": 2,
+      "derin": 1,
+      "kat": 3,
+      "vidalar": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "t10",
+      "x": 1,
+      "y": 1,
+      "gen": 1,
+      "derin": 2,
+      "kat": 3,
+      "vidalar": [
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ]
+}

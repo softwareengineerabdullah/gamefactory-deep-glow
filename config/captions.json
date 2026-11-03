@@ -1,0 +1,698 @@
+{
+  "download_link": "",
+  "default": {
+    "hook_text": "",
+    "caption": "",
+    "hashtags": [
+      "#deepglowsurvivor",
+      "#gaming",
+      "#mobilegame",
+      "#survivor"
+    ]
+  },
+  "scenarios": {
+    "boss": {
+      "hook_text": "",
+      "caption": "",
+      "hashtags": []
+    },
+    "levelup": {
+      "hook_text": "",
+      "caption": "",
+      "hashtags": []
+    },
+    "character": {
+      "hook_text": "",
+      "caption": "",
+      "hashtags": []
+    },
+    "evolution": {
+      "hook_text": "",
+      "caption": "",
+      "hashtags": []
+    },
+    "map": {
+      "hook_text": "",
+      "caption": "",
+      "hashtags": []
+    },
+    "gacha": {
+      "hook_text": "",
+      "caption": "",
+      "hashtags": []
+    }
+  },
+  "platform_limits": {
+    "tiktok": 2200,
+    "instagram": 2200,
+    "youtube": 100,
+    "x": 280,
+    "threads": 500
+  },
+  "platform_lang": {
+    "tiktok": "tr",
+    "instagram": "tr",
+    "youtube": "en",
+    "x": "en",
+    "threads": "tr"
+  },
+  "hashtag_pool": {
+    "core": [
+      "#survivor",
+      "#mobilegame",
+      "#deepglow",
+      "#deepglowsurvivor"
+    ],
+    "reach": [
+      "#gaming",
+      "#fyp",
+      "#shorts",
+      "#reels",
+      "#indiegame",
+      "#gamedev",
+      "#roguelike",
+      "#bulletheaven"
+    ],
+    "boss": [
+      "#bossfight",
+      "#boss"
+    ],
+    "levelup": [
+      "#levelup",
+      "#build"
+    ],
+    "character": [
+      "#characters",
+      "#tierlist"
+    ],
+    "weapon": [
+      "#weapons",
+      "#evolution"
+    ],
+    "map": [
+      "#map",
+      "#stage"
+    ],
+    "gacha": [
+      "#gacha",
+      "#pull"
+    ]
+  },
+  "videos": {
+    "gun-01-sabah": {
+      "caption_tr": "Dev boss geldi, ama build'im hazırdı. Sen kaç saniyede indirirdin?",
+      "caption_en": "Giant boss showed up, but my build was ready. How fast could you take it down?",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#bossfight"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-01-aksam": {
+      "caption_tr": "Doğru yeteneği seçmek oyunu çevirir. Sen hangisini seçerdin?",
+      "caption_en": "Picking the right perk flips the run. Which one would you pick?",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#levelup"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-02-sabah": {
+      "caption_tr": "Her karakterin kendine has bir oyun tarzı var. Hangisi senin?",
+      "caption_en": "Every character has its own playstyle. Which one is yours?",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#characters"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-02-aksam": {
+      "caption_tr": "Evrimleşen silah ekranı süpürüyor. Satisfying!",
+      "caption_en": "An evolved weapon sweeps the whole screen. Satisfying!",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#weapons"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-03-sabah": {
+      "caption_tr": "Yeni bölge, yeni düşmanlar, yeni tehlikeler.",
+      "caption_en": "New area, new enemies, new dangers.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gamedev"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-03-aksam": {
+      "caption_tr": "Şansımı denedim. Sonuç ekranda!",
+      "caption_en": "Tried my luck. Result is on screen!",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gacha"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-04-sabah": {
+      "caption_tr": "Mermi cehennemi içinde hayatta kalmanın tek yolu doğru hamle.",
+      "caption_en": "In a bullet hell, the only way to live is the right move.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#bossfight"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-04-aksam": {
+      "caption_tr": "Her level atlamada zor bir karar. Yorumlara yaz, seçimini görelim.",
+      "caption_en": "A tough call every level-up. Drop your pick in the comments.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#levelup"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-05-sabah": {
+      "caption_tr": "Doğru karakter, doğru build. Tier list'in zirvesi.",
+      "caption_en": "Right character, right build. Top of the tier list.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#characters"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-05-aksam": {
+      "caption_tr": "İki silahı birleştirince ortaya bu çıkıyor.",
+      "caption_en": "Combine two weapons and this happens.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#weapons"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-06-sabah": {
+      "caption_tr": "Her köşede tuzak var. Buradan sağ çıkabilir misin?",
+      "caption_en": "Traps at every corner. Can you survive this one?",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gamedev"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-06-aksam": {
+      "caption_tr": "Heyecan dorukta. Sence ne çıktı?",
+      "caption_en": "Hype is maxed out. Guess what dropped.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gacha"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-07-sabah": {
+      "caption_tr": "1 can kaldı, boss da 1 vuruş uzakta. Kim kazandı sence?",
+      "caption_en": "One HP left, boss one hit away. Guess who won.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#bossfight"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-07-aksam": {
+      "caption_tr": "XP akıyor, düşman kalabalığı büyüyor. Hız her şey.",
+      "caption_en": "XP is flowing, the horde keeps growing. Speed is everything.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#levelup"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-08-sabah": {
+      "caption_tr": "Hepsini denedim, favorimi buldum. Sen hangisini seviyorsun?",
+      "caption_en": "Tried them all and found my main. Who is yours?",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#characters"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-08-aksam": {
+      "caption_tr": "Önce zayıf, sonra efsane. Evrim her şeyi değiştiriyor.",
+      "caption_en": "Weak at first, legendary after. Evolution changes everything.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#weapons"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-09-sabah": {
+      "caption_tr": "Herkes ana yolu seçer, ben kestirmeyi buldum.",
+      "caption_en": "Everyone takes the main path. I found the shortcut.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gamedev"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-09-aksam": {
+      "caption_tr": "Bazen şans gerçekten yüzüne gülüyor.",
+      "caption_en": "Sometimes luck really smiles at you.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gacha"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-10-sabah": {
+      "caption_tr": "İmkansız diye bir şey yok, sadece yanlış build var.",
+      "caption_en": "Nothing is impossible, only the wrong build.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#bossfight"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-10-aksam": {
+      "caption_tr": "İki yetenek, bir sonuç: ekran temizliği. Denemelisin.",
+      "caption_en": "Two perks, one result: a cleared screen. You have to try it.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#levelup"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-11-sabah": {
+      "caption_tr": "Küçük yükseltmeler büyük fark yaratıyor.",
+      "caption_en": "Small upgrades make a big difference.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#characters"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-11-aksam": {
+      "caption_tr": "Tek silah, yüzlerce düşman. Hepsi gitti.",
+      "caption_en": "One weapon, hundreds of enemies. All gone.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#weapons"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-12-sabah": {
+      "caption_tr": "Dakikalar geçtikçe zorluk artıyor. Dayanabilir misin?",
+      "caption_en": "The longer you last the harder it gets. Can you hold?",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gamedev"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-12-aksam": {
+      "caption_tr": "Beklediğim karakter sonunda geldi.",
+      "caption_en": "The character I waited for finally arrived.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gacha"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-13-sabah": {
+      "caption_tr": "10. dakikada gelen boss işleri ciddileştiriyor. Hazır mısın?",
+      "caption_en": "The minute-10 boss gets serious. Are you ready?",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#bossfight"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-13-aksam": {
+      "caption_tr": "Doğru upgrade ile kalabalık bir anda eriyor.",
+      "caption_en": "With the right upgrade the horde just melts.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#levelup"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-14-sabah": {
+      "caption_tr": "Yeni kahraman, yeni yetenekler. İlk izlenimim: harika.",
+      "caption_en": "New hero, new abilities. First impression: awesome.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#characters"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-14-aksam": {
+      "caption_tr": "Maks seviyeye ulaşan silahın gücü başka.",
+      "caption_en": "A max-level weapon hits different.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#weapons"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-15-sabah": {
+      "caption_tr": "Dar alan mı, geniş alan mı? Build'ini ona göre kur.",
+      "caption_en": "Tight space or open field? Build accordingly.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gamedev"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-15-aksam": {
+      "caption_tr": "Arka arkaya iki nadir. Bugün benim günüm.",
+      "caption_en": "Two rares in a row. Today is my day.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gacha"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-16-sabah": {
+      "caption_tr": "Doğru silah, doğru zaman. Boss'a şans tanımadım.",
+      "caption_en": "Right weapon, right timing. The boss never had a chance.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#bossfight"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-16-aksam": {
+      "caption_tr": "Rastgele seçenekler ama akıllı seçimler. Survivor'ın sırrı bu.",
+      "caption_en": "Random options, smart choices. That is the survivor secret.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#levelup"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-17-sabah": {
+      "caption_tr": "Aynı harita, farklı karakter, tamamen farklı oyun.",
+      "caption_en": "Same map, different character, a completely different game.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#characters"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-17-aksam": {
+      "caption_tr": "Benim favorim bu. Seninkini yorumlarda duymak isterim.",
+      "caption_en": "This is my favorite. Tell me yours in the comments.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#weapons"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    },
+    "gun-18-sabah": {
+      "caption_tr": "Deep Glow atmosferi tam burada başlıyor.",
+      "caption_en": "The Deep Glow atmosphere starts right here.",
+      "hashtags": [
+        "#survivor",
+        "#mobilegame",
+        "#deepglow",
+        "#gamedev"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube",
+        "x",
+        "threads"
+      ]
+    }
+  }
+}

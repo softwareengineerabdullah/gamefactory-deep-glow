@@ -1,0 +1,11 @@
+{
+  "ad": "Bölge 2: Orman",
+  "aciklama": "Düşmanlar daha dayanıklı.",
+  "sure": 180,
+  "carpan": 1.5,
+  "zemin": [
+    "#18302a",
+    "#1d3a2f"
+  ],
+  "bossAd": "Orman Bekçisi"
+}

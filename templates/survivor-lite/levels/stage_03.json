@@ -1,0 +1,11 @@
+{
+  "ad": "Bölge 3: Mağara",
+  "aciklama": "Karanlıkta kalabalık.",
+  "sure": 180,
+  "carpan": 2.2,
+  "zemin": [
+    "#2a2438",
+    "#312a42"
+  ],
+  "bossAd": "Mağara Lordu"
+}

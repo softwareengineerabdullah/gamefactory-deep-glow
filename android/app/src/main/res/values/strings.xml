@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Deep Glow</string>
+    <string name="title_activity_main">Deep Glow: Survivor</string>
+    <string name="package_name">com.tolakstudio.deepglow</string>
+    <string name="custom_url_scheme">com.tolakstudio.deepglow</string>
+</resources>

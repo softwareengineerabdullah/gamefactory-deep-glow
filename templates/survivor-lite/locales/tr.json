@@ -1,0 +1,147 @@
+{
+  "game": {
+    "subtitle": "Hayatta kal, güçlen, geri dön"
+  },
+  "starter": {
+    "body": "500 coin + 100 gem\nSadece bir kez, 72 saat!"
+  },
+  "run": {
+    "over": "Run Bitti",
+    "cleared": "Bölge Temizlendi!",
+    "survived": "Hayatta Kaldın!",
+    "stats": "{time}  ·  {kills} düşman  ·  Seviye {lvl}",
+    "bpXp": "Battle Pass +{xp} XP",
+    "bpTier": "  →  Seviye {n}!",
+    "charXp": "{name} +{xp} XP · Sv {lvl}",
+    "starPieces": "+{n} yıldız parçası",
+    "weaponPieces": "+{n} silah parçası",
+    "weaponPiecesFor": "+{n} parça ({name})"
+  },
+  "death": {
+    "title": "Öldün!",
+    "continue": "Devam etmek\nister misin?"
+  },
+  "hud": {
+    "lvl": "Sv {n}",
+    "kills": "{n} düşman",
+    "boss": "BOSS!"
+  },
+  "hint": {
+    "surrounded": "Kuşatıldın!",
+    "bossDown": "Boss {n}/{max} yenildi!",
+    "arenaClosed": "Arena kapandı! Boss ölmeden çıkış yok",
+    "riskyDeal": "Riskli anlaşma! 60 sn: daha çok düşman, daha çok ödül",
+    "current": "Akıntı! Seni sürüklüyor",
+    "meteor": "Meteor yağmuru!",
+    "darkness": "Karanlık çöküyor! Işığını büyüt"
+  },
+  "cards": {
+    "startBonus": "Başlangıç Bonusu",
+    "oneMore": "Bir kart daha!",
+    "pickN": "{n} kart seçeceksin",
+    "newWeapon": "Yeni: {name}",
+    "newWeaponDesc": "Koleksiyonundan bir silah daha taşı",
+    "weaponUp": "Silah Yükselt: {name}",
+    "weaponUpDesc": "Sv {n} (bu run): +%10 hasar, +%5 ateş hızı",
+    "secondArrived": "İkincil silah geldi: {name}!",
+    "fusionTry": "Fusion Dene: {name}",
+    "fusionTryDesc": "{a} + {b} bu run için birleşir"
+  },
+  "card": {
+    "hasar": {
+      "name": "Hasar +",
+      "desc": "Tüm silahlar %20 daha güçlü"
+    },
+    "atesHizi": {
+      "name": "Ateş Hızı +",
+      "desc": "Silahlar %15 daha sık ateş eder"
+    },
+    "yeniSilah": {
+      "name": "Yeni Silah"
+    },
+    "can": {
+      "name": "Sağlık +",
+      "desc": "+20 maksimum sağlık ve tam iyileşme"
+    },
+    "hiz": {
+      "name": "Hareket +",
+      "desc": "%10 daha hızlı koşarsın"
+    },
+    "bahis": {
+      "name": "Riskli Anlaşma",
+      "desc": "60 sn: %40 daha çok düşman, %60 daha çok XP ve coin"
+    },
+    "miknatis": {
+      "name": "Mıknatıs +",
+      "desc": "XP'yi %40 daha uzaktan çekersin"
+    },
+    "silahYukselt": {
+      "name": "Silah Yükselt"
+    },
+    "fuzyonDene": {
+      "name": "Fusion Dene"
+    }
+  },
+  "boss": {
+    "stage_01": "Dev Zombi",
+    "stage_02": "Orman Bekçisi",
+    "stage_03": "Mağara Lordu",
+    "stage_04": "Kum Kralı",
+    "stage_05": "Ateş Devi",
+    "kum_yengeci": "Kum Yengeci",
+    "dev_ahtapot": "Dev Ahtapot",
+    "mercan_muhafizi": "Mercan Muhafızı",
+    "mercan_golemi": "Mercan Golemi",
+    "magara_bekcisi": "Mağara Bekçisi",
+    "magara_ejderi": "Mağara Ejderi",
+    "cukur_avcisi": "Çukur Avcısı",
+    "leviathan": "Leviathan",
+    "harabe_muhafizi": "Harabe Muhafızı",
+    "antik_bekci": "Antik Bekçi",
+    "yildiz_denizanasi": "Yıldız Denizanası",
+    "kozmik_balina": "Kozmik Balina",
+    "saat_muhafizi": "Saat Muhafızı",
+    "zaman_bekcisi": "Zaman Bekçisi",
+    "atlantis_muhafizi": "Atlantis Muhafızı",
+    "atlantis_krali": "Atlantis Kralı",
+    "golge_leviathan": "Gölge Leviathan",
+    "mercan_anka": "Mercan Anka Kuşu",
+    "derin_deniz_ejderi": "Derin Deniz Ejderi",
+    "karanlik_ahtapot": "Karanlık Ahtapot"
+  },
+  "chapter": {
+    "1": "Derin Deniz",
+    "2": "Mercan Resifi",
+    "3": "Karanlık Mağara",
+    "4": "Okyanus Çukuru",
+    "5": "Antik Harabe",
+    "6": "Kozmik Okyanus",
+    "7": "Zaman Çukuru",
+    "8": "Kayıp Şehir Atlantis"
+  },
+  "tut": {
+    "move": "Sağ alttaki joystick ile hareket et",
+    "autoFire": "Ateş otomatik! Sen sadece kaç.",
+    "bossAt60": "60. saniyede boss geliyor…"
+  },
+  "deep": {
+    "menu": "Derin Dalış",
+    "title": "DERİN DALIŞ",
+    "result": "Skor {score}  ·  En iyi {best}",
+    "share": "Skoru Paylaş",
+    "score": "SKOR",
+    "stats": "{time} dayandım · {kills} düşman · {boss} boss",
+    "level": "Seviye {lvl}",
+    "challenge": "Sen ne kadar dayanırsın?",
+    "tag": "Deep Glow: Survivor",
+    "text": "Deep Glow: Survivor'da Derin Dalış'ta {score} puan yaptım ({time}, {boss} boss). Sen ne kadar dayanırsın?",
+    "copied": "Skor metni panoya kopyalandı"
+  },
+  "drop": {
+    "coin": "Hazine",
+    "can": "Şifa",
+    "miknatis": "Mıknatıs",
+    "bomba": "Patlama",
+    "xp": "Işık Akını"
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#12345a"/><stop offset=".55" stop-color="#0d2238"/><stop offset="1" stop-color="#0A1929"/></radialGradient>
+<linearGradient id="tm" x1="0" y1="330" x2="0" y2="860" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00E5CC"/><stop offset="1" stop-color="#FF6B9D"/></linearGradient>
+<linearGradient id="halka" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E5CC"/><stop offset="1" stop-color="#FF6B9D"/></linearGradient>
+<radialGradient id="isik"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#7ff6e8"/><stop offset=".7" stop-color="#00E5CC" stop-opacity=".5"/><stop offset="1" stop-color="#00E5CC" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="daire"><circle cx="512" cy="512" r="472"/></clipPath>
+</defs>
+<circle cx="512" cy="512" r="490" fill="#0A1929"/>
+<circle cx="512" cy="512" r="472" fill="url(#bg)"/>
+<g clip-path="url(#daire)">
+<g fill="#00E5CC" opacity=".35"><circle cx="250" cy="330" r="10"/><circle cx="790" cy="300" r="14"/><circle cx="770" cy="760" r="8"/><circle cx="230" cy="700" r="7"/></g>
+<g filter="url(#glow)">
+<path d="M282 548C282 300 742 300 742 548Q696 600 650 552Q604 600 558 552Q512 600 466 552Q420 600 374 552Q328 600 282 548Z" fill="url(#tm)"/>
+<g fill="none" stroke="url(#tm)" stroke-width="34" stroke-linecap="round">
+<path d="M360 590C330 650 390 700 356 770"/><path d="M436 596C412 670 470 720 440 810"/><path d="M512 600C490 690 540 740 512 860"/><path d="M588 596C612 670 554 720 584 810"/><path d="M664 590C694 650 634 700 668 770"/>
+</g>
+</g>
+<path d="M352 470C362 400 422 360 486 356" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="22" stroke-linecap="round"/>
+</g>
+<circle cx="512" cy="512" r="472" fill="none" stroke="url(#halka)" stroke-width="18"/>
+</svg>

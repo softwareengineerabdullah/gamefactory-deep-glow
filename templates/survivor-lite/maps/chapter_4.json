@@ -1,0 +1,691 @@
+{
+ "no": 4,
+ "ad": "Okyanus Çukuru",
+ "zorluk": "çok zor",
+ "tema": {
+  "zemin": [
+   "#040d1a",
+   "#07172b"
+  ],
+  "renk": "#00e5cc"
+ },
+ "boss": {
+  "id": "leviathan",
+  "ad": "Leviathan",
+  "renk": "#00bfa6",
+  "can": 3.0,
+  "boyut": 1.6
+ },
+ "kozmetik": "cukur_parlamasi",
+ "seviyeler": [
+  {
+   "id": "4-1",
+   "bolum": 4,
+   "index": 1,
+   "sure": 170,
+   "carpan": 2.9,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 36,
+    "adet": 16
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 0.9,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    170
+   ],
+   "yildiz": {
+    "sureSn": 215,
+    "hasar": 55
+   }
+  },
+  {
+   "id": "4-2",
+   "bolum": 4,
+   "index": 2,
+   "sure": 175,
+   "carpan": 2.96,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 35,
+    "adet": 17
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 0.92,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    175
+   ],
+   "yildiz": {
+    "sureSn": 220,
+    "hasar": 54
+   }
+  },
+  {
+   "id": "4-3",
+   "bolum": 4,
+   "index": 3,
+   "sure": 175,
+   "carpan": 3.02,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 35,
+    "adet": 17
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 0.93,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    175
+   ],
+   "yildiz": {
+    "sureSn": 220,
+    "hasar": 53
+   }
+  },
+  {
+   "id": "4-4",
+   "bolum": 4,
+   "index": 4,
+   "sure": 180,
+   "carpan": 3.07,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 34,
+    "adet": 18
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 0.95,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    180
+   ],
+   "yildiz": {
+    "sureSn": 225,
+    "hasar": 53
+   }
+  },
+  {
+   "id": "4-5",
+   "bolum": 4,
+   "index": 5,
+   "sure": 180,
+   "carpan": 3.13,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 34,
+    "adet": 18
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 0.96,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    180
+   ],
+   "yildiz": {
+    "sureSn": 225,
+    "hasar": 52
+   }
+  },
+  {
+   "id": "4-6",
+   "bolum": 4,
+   "index": 6,
+   "sure": 185,
+   "carpan": 3.19,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 33,
+    "adet": 19
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 0.98,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    185
+   ],
+   "yildiz": {
+    "sureSn": 230,
+    "hasar": 51
+   }
+  },
+  {
+   "id": "4-7",
+   "bolum": 4,
+   "index": 7,
+   "sure": 185,
+   "carpan": 3.25,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 33,
+    "adet": 19
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 0.99,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    185
+   ],
+   "yildiz": {
+    "sureSn": 230,
+    "hasar": 50
+   }
+  },
+  {
+   "id": "4-8",
+   "bolum": 4,
+   "index": 8,
+   "sure": 190,
+   "carpan": 3.31,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 32,
+    "adet": 20
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.01,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    190
+   ],
+   "yildiz": {
+    "sureSn": 235,
+    "hasar": 49
+   }
+  },
+  {
+   "id": "4-9",
+   "bolum": 4,
+   "index": 9,
+   "sure": 190,
+   "carpan": 3.36,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 32,
+    "adet": 20
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.03,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    190
+   ],
+   "yildiz": {
+    "sureSn": 235,
+    "hasar": 49
+   }
+  },
+  {
+   "id": "4-10",
+   "bolum": 4,
+   "index": 10,
+   "sure": 195,
+   "carpan": 3.42,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 31,
+    "adet": 21
+   },
+   "boss": {
+    "id": "golge_leviathan",
+    "ad": "Gölge Leviathan",
+    "renk": "#3a506b",
+    "can": 2.3,
+    "boyut": 1.4,
+    "tip": "elit"
+   },
+   "bosslar": [
+    195
+   ],
+   "yildiz": {
+    "sureSn": 240,
+    "hasar": 48
+   }
+  },
+  {
+   "id": "4-11",
+   "bolum": 4,
+   "index": 11,
+   "sure": 195,
+   "carpan": 3.48,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 31,
+    "adet": 21
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.06,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    195
+   ],
+   "yildiz": {
+    "sureSn": 240,
+    "hasar": 47
+   }
+  },
+  {
+   "id": "4-12",
+   "bolum": 4,
+   "index": 12,
+   "sure": 200,
+   "carpan": 3.54,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 30,
+    "adet": 22
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.07,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    200
+   ],
+   "yildiz": {
+    "sureSn": 245,
+    "hasar": 46
+   }
+  },
+  {
+   "id": "4-13",
+   "bolum": 4,
+   "index": 13,
+   "sure": 200,
+   "carpan": 3.59,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 30,
+    "adet": 22
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.09,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    200
+   ],
+   "yildiz": {
+    "sureSn": 245,
+    "hasar": 46
+   }
+  },
+  {
+   "id": "4-14",
+   "bolum": 4,
+   "index": 14,
+   "sure": 205,
+   "carpan": 3.65,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 29,
+    "adet": 23
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.11,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    205
+   ],
+   "yildiz": {
+    "sureSn": 250,
+    "hasar": 45
+   }
+  },
+  {
+   "id": "4-15",
+   "bolum": 4,
+   "index": 15,
+   "sure": 205,
+   "carpan": 3.71,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 29,
+    "adet": 23
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.12,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    205
+   ],
+   "yildiz": {
+    "sureSn": 250,
+    "hasar": 44
+   }
+  },
+  {
+   "id": "4-16",
+   "bolum": 4,
+   "index": 16,
+   "sure": 210,
+   "carpan": 3.77,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 28,
+    "adet": 24
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.14,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    210
+   ],
+   "yildiz": {
+    "sureSn": 255,
+    "hasar": 43
+   }
+  },
+  {
+   "id": "4-17",
+   "bolum": 4,
+   "index": 17,
+   "sure": 210,
+   "carpan": 3.83,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 28,
+    "adet": 24
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.15,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    210
+   ],
+   "yildiz": {
+    "sureSn": 255,
+    "hasar": 42
+   }
+  },
+  {
+   "id": "4-18",
+   "bolum": 4,
+   "index": 18,
+   "sure": 215,
+   "carpan": 3.88,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 27,
+    "adet": 25
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.17,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    215
+   ],
+   "yildiz": {
+    "sureSn": 260,
+    "hasar": 42
+   }
+  },
+  {
+   "id": "4-19",
+   "bolum": 4,
+   "index": 19,
+   "sure": 215,
+   "carpan": 3.94,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 27,
+    "adet": 25
+   },
+   "boss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.18,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    215
+   ],
+   "yildiz": {
+    "sureSn": 260,
+    "hasar": 41
+   }
+  },
+  {
+   "id": "4-20",
+   "bolum": 4,
+   "index": 20,
+   "sure": 250,
+   "carpan": 4.0,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 0.8,
+    "golem": 0.22
+   },
+   "yarasaSn": 10,
+   "golemSn": 45,
+   "dalga": {
+    "aralikSn": 26,
+    "adet": 26
+   },
+   "boss": {
+    "id": "leviathan",
+    "ad": "Leviathan",
+    "renk": "#00bfa6",
+    "can": 3.0,
+    "boyut": 1.6,
+    "tip": "final"
+   },
+   "bosslar": [
+    138,
+    250
+   ],
+   "araBoss": {
+    "id": "cukur_avcisi",
+    "ad": "Çukur Avcısı",
+    "renk": "#5ef2df",
+    "tip": "mini",
+    "can": 1.3,
+    "boyut": 1.1
+   },
+   "yildiz": {
+    "sureSn": 325,
+    "hasar": 40
+   }
+  }
+ ]
+}

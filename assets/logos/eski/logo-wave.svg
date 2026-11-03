@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#12345a"/><stop offset=".55" stop-color="#0d2238"/><stop offset="1" stop-color="#0A1929"/></radialGradient>
+<linearGradient id="tm" x1="0" y1="300" x2="0" y2="860" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00E5CC"/><stop offset="1" stop-color="#FF6B9D"/></linearGradient>
+<linearGradient id="halka" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E5CC"/><stop offset="1" stop-color="#FF6B9D"/></linearGradient>
+<radialGradient id="isik"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#7ff6e8"/><stop offset=".7" stop-color="#00E5CC" stop-opacity=".5"/><stop offset="1" stop-color="#00E5CC" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="daire"><circle cx="512" cy="512" r="472"/></clipPath>
+</defs>
+<circle cx="512" cy="512" r="490" fill="#0A1929"/>
+<circle cx="512" cy="512" r="472" fill="url(#bg)"/>
+<g clip-path="url(#daire)">
+<g fill="#00E5CC" opacity=".35"><circle cx="250" cy="330" r="10"/><circle cx="790" cy="300" r="14"/><circle cx="770" cy="760" r="8"/><circle cx="230" cy="700" r="7"/></g>
+<g filter="url(#glow)">
+<circle cx="512" cy="410" r="170" fill="url(#isik)" opacity=".9"/>
+<circle cx="512" cy="410" r="62" fill="#fff"/>
+</g>
+<g fill="none" stroke-linecap="round" filter="url(#glow)">
+<path d="M90 640C210 560 330 560 450 640S690 720 810 640S990 560 1060 620" stroke="#00E5CC" stroke-width="54"/>
+<path d="M-20 770C110 700 230 700 360 770S600 840 730 770S930 700 1040 750" stroke="#FF6B9D" stroke-width="54"/>
+</g>
+</g>
+<circle cx="512" cy="512" r="472" fill="none" stroke="url(#halka)" stroke-width="18"/>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "link": "",
+  "hashtags": ["#DeepGlow", "#Survivor", "#mobilegame", "#indiegame"],
+  "default": { "hook_text": "", "caption": "" },
+  "senaryolar": {
+    "boss":    { "hook_text": "", "caption": "" },
+    "levelup": { "hook_text": "", "caption": "" },
+    "karakter":{ "hook_text": "", "caption": "" },
+    "silah":   { "hook_text": "", "caption": "" },
+    "harita":  { "hook_text": "", "caption": "" },
+    "gacha":   { "hook_text": "", "caption": "" }
+  },
+  "platform": {
+    "tiktok":    { "caption": "", "hashtags": [] },
+    "instagram": { "caption": "", "hashtags": [] },
+    "youtube":   { "caption": "", "hashtags": ["#Shorts"] },
+    "x":         { "caption": "", "hashtags": [] },
+    "threads":   { "caption": "", "hashtags": [] }
+  }
+}

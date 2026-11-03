@@ -1,0 +1,147 @@
+{
+  "game": {
+    "subtitle": "Survive, power up, come back"
+  },
+  "starter": {
+    "body": "500 coins + 100 gems\nOne time only, 72 hours!"
+  },
+  "run": {
+    "over": "Run Over",
+    "cleared": "Zone Cleared!",
+    "survived": "You Survived!",
+    "stats": "{time}  ·  {kills} enemies  ·  Level {lvl}",
+    "bpXp": "Battle Pass +{xp} XP",
+    "bpTier": "  →  Tier {n}!",
+    "charXp": "{name} +{xp} XP · Lv {lvl}",
+    "starPieces": "+{n} star shards",
+    "weaponPieces": "+{n} weapon shards",
+    "weaponPiecesFor": "+{n} shards ({name})"
+  },
+  "death": {
+    "title": "You died!",
+    "continue": "Want to\ncontinue?"
+  },
+  "hud": {
+    "lvl": "Lv {n}",
+    "kills": "{n} enemies",
+    "boss": "BOSS!"
+  },
+  "hint": {
+    "surrounded": "Surrounded!",
+    "bossDown": "Boss {n}/{max} defeated!",
+    "arenaClosed": "The arena is sealed! No way out until the boss falls",
+    "riskyDeal": "Risky Deal! 60 s: more enemies, more rewards",
+    "current": "Current! It's pulling you",
+    "meteor": "Meteor shower!",
+    "darkness": "Darkness falls! Grow your light"
+  },
+  "cards": {
+    "startBonus": "Starting Bonus",
+    "oneMore": "One more card!",
+    "pickN": "You'll pick {n} cards",
+    "newWeapon": "New: {name}",
+    "newWeaponDesc": "Carry another weapon from your collection",
+    "weaponUp": "Upgrade: {name}",
+    "weaponUpDesc": "Lv {n} (this run): +10% damage, +5% fire rate",
+    "secondArrived": "Secondary weapon: {name}!",
+    "fusionTry": "Try Fusion: {name}",
+    "fusionTryDesc": "{a} + {b} merge for this run"
+  },
+  "card": {
+    "hasar": {
+      "name": "Damage +",
+      "desc": "All weapons 20% stronger"
+    },
+    "atesHizi": {
+      "name": "Fire Rate +",
+      "desc": "Weapons fire 15% faster"
+    },
+    "yeniSilah": {
+      "name": "New Weapon"
+    },
+    "can": {
+      "name": "Health +",
+      "desc": "+20 max health and full heal"
+    },
+    "hiz": {
+      "name": "Speed +",
+      "desc": "Move 10% faster"
+    },
+    "bahis": {
+      "name": "Risky Deal",
+      "desc": "60 s: 40% more enemies, 60% more XP and coin"
+    },
+    "miknatis": {
+      "name": "Magnet +",
+      "desc": "Pull XP from 40% farther"
+    },
+    "silahYukselt": {
+      "name": "Weapon Up"
+    },
+    "fuzyonDene": {
+      "name": "Try Fusion"
+    }
+  },
+  "boss": {
+    "stage_01": "Giant Zombie",
+    "stage_02": "Forest Warden",
+    "stage_03": "Cave Lord",
+    "stage_04": "Sand King",
+    "stage_05": "Fire Giant",
+    "kum_yengeci": "Sand Crab",
+    "dev_ahtapot": "Giant Octopus",
+    "mercan_muhafizi": "Coral Warden",
+    "mercan_golemi": "Coral Golem",
+    "magara_bekcisi": "Cave Keeper",
+    "magara_ejderi": "Cave Dragon",
+    "cukur_avcisi": "Trench Hunter",
+    "leviathan": "Leviathan",
+    "harabe_muhafizi": "Ruin Guardian",
+    "antik_bekci": "Ancient Sentinel",
+    "yildiz_denizanasi": "Star Jellyfish",
+    "kozmik_balina": "Cosmic Whale",
+    "saat_muhafizi": "Clock Warden",
+    "zaman_bekcisi": "Time Keeper",
+    "atlantis_muhafizi": "Atlantean Guard",
+    "atlantis_krali": "King of Atlantis",
+    "golge_leviathan": "Shadow Leviathan",
+    "mercan_anka": "Coral Phoenix",
+    "derin_deniz_ejderi": "Abyssal Dragon",
+    "karanlik_ahtapot": "Dark Octopus"
+  },
+  "chapter": {
+    "1": "Deep Sea",
+    "2": "Coral Reef",
+    "3": "Dark Cave",
+    "4": "Ocean Trench",
+    "5": "Ancient Ruins",
+    "6": "Cosmic Ocean",
+    "7": "Time Trench",
+    "8": "Lost City of Atlantis"
+  },
+  "tut": {
+    "move": "Move with the joystick at bottom right",
+    "autoFire": "Auto-fire! Just dodge.",
+    "bossAt60": "Boss arrives at 60 seconds…"
+  },
+  "deep": {
+    "menu": "Deep Dive",
+    "title": "DEEP DIVE",
+    "result": "Score {score}  ·  Best {best}",
+    "share": "Share score",
+    "score": "SCORE",
+    "stats": "Survived {time} · {kills} enemies · {boss} bosses",
+    "level": "Level {lvl}",
+    "challenge": "How long can you last?",
+    "tag": "Deep Glow: Survivor",
+    "text": "I scored {score} in Deep Glow: Survivor's Deep Dive ({time}, {boss} bosses). How long can you last?",
+    "copied": "Score copied to clipboard"
+  },
+  "drop": {
+    "coin": "Treasure",
+    "can": "Heal",
+    "miknatis": "Magnet",
+    "bomba": "Blast",
+    "xp": "Light Surge"
+  }
+}

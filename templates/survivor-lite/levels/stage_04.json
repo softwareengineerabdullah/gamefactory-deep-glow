@@ -1,0 +1,11 @@
+{
+  "ad": "Bölge 4: Çöl",
+  "aciklama": "Sıcak ve acımasız.",
+  "sure": 180,
+  "carpan": 3.0,
+  "zemin": [
+    "#5a4628",
+    "#634e2d"
+  ],
+  "bossAd": "Kum Kralı"
+}

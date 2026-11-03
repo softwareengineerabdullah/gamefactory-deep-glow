@@ -1,0 +1,147 @@
+{
+  "game": {
+    "subtitle": "Überleben, stärker werden, wiederkommen"
+  },
+  "starter": {
+    "body": "500 Münzen + 100 Gems\nNur einmal, 72 Stunden!"
+  },
+  "run": {
+    "over": "Lauf vorbei",
+    "cleared": "Zone gesäubert!",
+    "survived": "Überlebt!",
+    "stats": "{time}  ·  {kills} Gegner  ·  Level {lvl}",
+    "bpXp": "Battle Pass +{xp} XP",
+    "bpTier": "  →  Stufe {n}!",
+    "charXp": "{name} +{xp} XP · Lv {lvl}",
+    "starPieces": "+{n} Sternsplitter",
+    "weaponPieces": "+{n} Waffensplitter",
+    "weaponPiecesFor": "+{n} Splitter ({name})"
+  },
+  "death": {
+    "title": "Du bist tot!",
+    "continue": "Weiter-\nspielen?"
+  },
+  "hud": {
+    "lvl": "Lv {n}",
+    "kills": "{n} Gegner",
+    "boss": "BOSS!"
+  },
+  "hint": {
+    "surrounded": "Umzingelt!",
+    "bossDown": "Boss {n}/{max} besiegt!",
+    "arenaClosed": "Die Arena ist versiegelt! Kein Ausweg, bis der Boss fällt",
+    "riskyDeal": "Riskanter Deal! 60 s: mehr Gegner, mehr Belohnung",
+    "current": "Strömung! Sie zieht dich mit",
+    "meteor": "Meteorregen!",
+    "darkness": "Dunkelheit bricht herein! Lass dein Licht wachsen"
+  },
+  "cards": {
+    "startBonus": "Startbonus",
+    "oneMore": "Noch eine Karte!",
+    "pickN": "Du wählst {n} Karten",
+    "newWeapon": "Neu: {name}",
+    "newWeaponDesc": "Nimm eine weitere Waffe mit",
+    "weaponUp": "Upgrade: {name}",
+    "weaponUpDesc": "Lv {n} (dieser Lauf): +10 % Schaden, +5 % Feuerrate",
+    "secondArrived": "Zweitwaffe: {name}!",
+    "fusionTry": "Fusion testen: {name}",
+    "fusionTryDesc": "{a} + {b} verschmelzen für diesen Lauf"
+  },
+  "card": {
+    "hasar": {
+      "name": "Schaden +",
+      "desc": "Alle Waffen 20 % stärker"
+    },
+    "atesHizi": {
+      "name": "Feuerrate +",
+      "desc": "Waffen feuern 15 % schneller"
+    },
+    "yeniSilah": {
+      "name": "Neue Waffe"
+    },
+    "can": {
+      "name": "Gesundheit +",
+      "desc": "+20 max. Gesundheit, volle Heilung"
+    },
+    "hiz": {
+      "name": "Tempo +",
+      "desc": "10 % schneller laufen"
+    },
+    "miknatis": {
+      "name": "Magnet +",
+      "desc": "Zieht XP 40 % weiter an"
+    },
+    "silahYukselt": {
+      "name": "Waffen-Upgrade"
+    },
+    "fuzyonDene": {
+      "name": "Fusion testen"
+    },
+    "bahis": {
+      "name": "Riskanter Deal",
+      "desc": "60 s: 40 % mehr Gegner, 60 % mehr EP und Münzen"
+    }
+  },
+  "boss": {
+    "stage_01": "Riesenzombie",
+    "stage_02": "Waldhüter",
+    "stage_03": "Höhlenfürst",
+    "stage_04": "Sandkönig",
+    "stage_05": "Feuerriese",
+    "kum_yengeci": "Sandkrabbe",
+    "dev_ahtapot": "Riesenkrake",
+    "mercan_muhafizi": "Korallenwächter",
+    "mercan_golemi": "Korallengolem",
+    "magara_bekcisi": "Höhlenwächter",
+    "magara_ejderi": "Höhlendrache",
+    "cukur_avcisi": "Grabenjäger",
+    "leviathan": "Leviathan",
+    "harabe_muhafizi": "Ruinenwächter",
+    "antik_bekci": "Antiker Wächter",
+    "yildiz_denizanasi": "Sternenqualle",
+    "kozmik_balina": "Kosmischer Wal",
+    "saat_muhafizi": "Uhrenwächter",
+    "zaman_bekcisi": "Zeithüter",
+    "atlantis_muhafizi": "Atlantischer Wächter",
+    "atlantis_krali": "König von Atlantis",
+    "golge_leviathan": "Schatten-Leviathan",
+    "mercan_anka": "Korallenphönix",
+    "derin_deniz_ejderi": "Tiefseedrache",
+    "karanlik_ahtapot": "Dunkler Krake"
+  },
+  "chapter": {
+    "1": "Tiefsee",
+    "2": "Korallenriff",
+    "3": "Dunkle Höhle",
+    "4": "Tiefseegraben",
+    "5": "Antike Ruinen",
+    "6": "Kosmischer Ozean",
+    "7": "Zeitgraben",
+    "8": "Die verlorene Stadt Atlantis"
+  },
+  "tut": {
+    "move": "Beweg dich mit dem Joystick unten rechts",
+    "autoFire": "Auto-Feuer! Weich einfach aus.",
+    "bossAt60": "Bei 60 Sekunden kommt der Boss…"
+  },
+  "deep": {
+    "menu": "Tiefentauchgang",
+    "title": "TIEFENTAUCHGANG",
+    "result": "Punkte {score}  ·  Bestwert {best}",
+    "share": "Punkte teilen",
+    "score": "PUNKTE",
+    "stats": "{time} überlebt · {kills} Gegner · {boss} Bosse",
+    "level": "Stufe {lvl}",
+    "challenge": "Wie lange hältst du durch?",
+    "tag": "Deep Glow: Survivor",
+    "text": "Ich habe im Tiefentauchgang von Deep Glow: Survivor {score} Punkte erreicht ({time}, {boss} Bosse). Wie lange hältst du durch?",
+    "copied": "Punkte in die Zwischenablage kopiert"
+  },
+  "drop": {
+    "coin": "Schatz",
+    "can": "Heilung",
+    "miknatis": "Magnet",
+    "bomba": "Explosion",
+    "xp": "Lichtflut"
+  }
+}

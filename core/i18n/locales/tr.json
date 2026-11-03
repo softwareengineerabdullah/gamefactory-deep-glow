@@ -1,0 +1,995 @@
+{
+  "btn": {
+    "play": "OYNA",
+    "levels": "Seviyeler",
+    "settings": "Ayarlar",
+    "back": "Geri",
+    "continue": "Devam",
+    "continueOn": "Devam et",
+    "buy": "Satın Al",
+    "watch": "İzle",
+    "later": "Sonra",
+    "maybeLater": "Belki sonra",
+    "language": "Dil",
+    "great": "Harika!",
+    "cancel": "Vazgeç",
+    "noThanks": "Hayır, teşekkürler",
+    "claim": "AL",
+    "claimReward": "Ödülü Al",
+    "letsGo": "Hadi başlayalım!",
+    "mainMenu": "Ana Menü",
+    "restart": "Yeniden Başla",
+    "playAgain": "Tekrar Oyna",
+    "retry": "Tekrar Dene",
+    "nextLevel": "Sonraki Seviye",
+    "toMenu": "Menüye dön",
+    "select": "Seç",
+    "resetStreak": "Seriyi sıfırla"
+  },
+  "tab": {
+    "play": "Oyna",
+    "upgrade": "Yükselt",
+    "collection": "Koleksiyon",
+    "quests": "Görevler",
+    "daily": "Günlük",
+    "pass": "Pass",
+    "challenge": "Meydan\nOkuma",
+    "battlePass": "Battle Pass",
+    "soon": "Yakında",
+    "new": "YENİ",
+    "map": "Harita"
+  },
+  "settings": {
+    "music": "Müzik",
+    "sfx": "Efektler",
+    "haptics": "Titreşim",
+    "on": "Açık",
+    "off": "Kapalı",
+    "toggle": "{name}: {state}",
+    "languageTitle": "Dil / Language",
+    "restore": "Satın alımları geri yükle",
+    "checking": "Kontrol ediliyor…",
+    "processing": "İşleniyor…",
+    "noAdsOwned": "Reklamsız ✓",
+    "noAdsThanks": "Teşekkürler! Reklamlar kaldırıldı.",
+    "restored": "Satın alımların geri yüklendi.",
+    "nothingToRestore": "Geri yüklenecek satın alım bulunamadı."
+  },
+  "pause": {
+    "title": "Duraklatıldı"
+  },
+  "result": {
+    "lose": "Olmadı...",
+    "score": "Skor: {n}",
+    "allDone": "Tüm seviyeler bitti!"
+  },
+  "reward": {
+    "title": "Ödül!",
+    "congrats": "Tebrikler!",
+    "claimed": "Ödülünü aldın!",
+    "newFeature": "YENİ ÖZELLİK AÇILDI!",
+    "newFeatures": "YENİ ÖZELLİKLER AÇILDI!",
+    "levelUp": "Seviye Atladın!",
+    "streakBroken": "Seri bozuldu",
+    "gift": "Hediye: {reward}",
+    "newWeapon": "Yeni silah: {name}!",
+    "doubled": "2x alındı ✓",
+    "packBought": "Paket alındı!",
+    "seasonEnd": "Sezon {n} bitti!",
+    "questDone": "Görev tamam!",
+    "chestOpened": "Sandık açıldı!",
+    "firstChestFree": "İlk sandık bedava!",
+    "wheel": "Çark ödülü!",
+    "dayReward": "{n}. Gün Ödülü",
+    "tierReward": "Seviye {n} ödülü",
+    "dailyBonus": "Günlük Bonus!",
+    "energyPlus": "+1 can",
+    "equipment": "Yeni ekipman: {name}"
+  },
+  "cur": {
+    "coin": "coin",
+    "gem": "gem",
+    "energy": "can",
+    "shard": "parça",
+    "charShard": "karakter parçası",
+    "rareWeapon": "nadir silah",
+    "unlocked": "{name} açıldı!",
+    "starPiece": "yıldız parçası",
+    "weaponPiece": "silah parçası"
+  },
+  "ad": {
+    "revive": "▶ Reklam izle, diril",
+    "reviveFirst": "▶ Reklam İzle ve Diril",
+    "coin2x": "▶ 2x Coin (reklam)",
+    "energy": "▶ Reklam izle, +1 can",
+    "energyLeft": "▶ Reklam İzle +1 can ({n})",
+    "watchContinue": "▶ İzle, Devam Et",
+    "loading": "Reklam yükleniyor…",
+    "preparing": "Reklam hazırlanıyor…",
+    "notReady": "Reklam hazır değil",
+    "noneLeftToday": "Bugünlük reklam hakkı bitti",
+    "limitToday": "Bugünlük hakkın bitti",
+    "saveStreak": "▶ Reklam izle, seriyi kurtar",
+    "doubleReward": "▶ Reklam izle, 2x ödül",
+    "progress": "▶ Reklam izle  ({n}/{max})"
+  },
+  "offer": {
+    "uses": "▶ {name}  ({n} hak)",
+    "chest": "Günlük Sandık",
+    "wheel": "Çarkıfelek",
+    "energy": "Can +1",
+    "limited": "SINIRLI TEKLİF",
+    "timeLeft": "{time} kaldı",
+    "once": "Sadece bir kez!"
+  },
+  "energy": {
+    "refill": "Can doldur",
+    "emptyCta": "Canın bitti! Reklam izle +1 veya bekle",
+    "emptyHint": "Reklam izle +1 can kazan veya bekle",
+    "filled": "Canın doldu!",
+    "filledBody": "{max} canın hazır, hadi oyna!",
+    "max": "MAX",
+    "runSpent": "Can harcandı (-1)",
+    "full": "Can dolu",
+    "empty": "Canın bitti",
+    "next": "Sonraki can: {time}",
+    "spent": "-1 can  ·  kalan {n}/{max}"
+  },
+  "notif": {
+    "livesBody": "Yeni bir run için hazırsın.",
+    "dailyTitle": "Günlük ödülün hazır",
+    "dailyBody": "Serini koru: {n}. gün ödülü seni bekliyor.",
+    "weeklyTitle": "Meydan okumaya son 24 saat!",
+    "weeklyBody": "{name} — ödül haftayla birlikte kaybolacak."
+  },
+  "iap": {
+    "removeAds": "Reklamları Kaldır",
+    "starterPack": "Başlangıç Paketi",
+    "premium": "Premium'u Aç",
+    "premiumOn": "Premium yol açık ✓",
+    "premiumSoon": "Premium yol yakında",
+    "failed": "Satın alma başarısız",
+    "price": "Fiyat",
+    "withPrice": "{label} — {price}",
+    "gems": "{n} Gem"
+  },
+  "error": {
+    "connection": "Bağlantı hatası",
+    "retry": "Tekrar dene"
+  },
+  "streak": {
+    "title": "Giriş Serisi",
+    "day": "{n}. Gün!",
+    "dayShort": "{n}. Gün",
+    "today": "Bugünün ödülü",
+    "tomorrow": "Yarın gel, {reward} kazan!",
+    "rareWeapon": "+ rare silah",
+    "missed": "Bir gün kaçırdın!",
+    "aboutToBreak": "{n} günlük serin bozulmak üzere.\nReklam izle, seriyi kurtar!",
+    "saved": "Serin kurtarıldı!",
+    "restarted": "Bir gün kaçırdın, seri baştan başladı",
+    "claimedTag": "ALINDI",
+    "comeTomorrow": "Yarın yeni ödül seni bekliyor"
+  },
+  "welcome": {
+    "title": "Seni özledik!",
+    "body": "{n} gündür yoktun. İşte sana hediye:"
+  },
+  "ftue": {
+    "nextRun": "Sonraki run'dan sonra",
+    "runsLater": "{n} run sonra",
+    "tomorrow": "Yarın açılır",
+    "daysLater": "{n} gün sonra",
+    "lockedMsg": "{name}: {when}"
+  },
+  "feature": {
+    "yukselt": {
+      "name": "Yükselt",
+      "desc": "Coin harca, kalıcı olarak güçlen."
+    },
+    "haftalik": {
+      "name": "Haftalık Meydan Okuma",
+      "desc": "Bu hafta tamamla, özel kozmetik kazan."
+    },
+    "koleksiyon": {
+      "name": "Koleksiyon",
+      "desc": "Yeni silahlar aç, run'larda kart olarak çıksın."
+    },
+    "enerji": {
+      "name": "Can",
+      "desc": "Her run 1 can harcar, 30 dakikada 1 dolar."
+    },
+    "gunluk": {
+      "name": "Günlük Ödül",
+      "desc": "Her gün gir, 7. gün büyük ödül."
+    },
+    "gorevler": {
+      "name": "Görevler",
+      "desc": "Günlük görevleri bitir, gem kazan."
+    },
+    "battlepass": {
+      "name": "Battle Pass",
+      "desc": "Sezonluk ödül yolu: her run XP kazandırır."
+    },
+    "gacha": {
+      "name": "Sandık",
+      "desc": "Sandık aç: coin, gem, karakter parçası. İlki bedava!"
+    },
+    "karakter": {
+      "name": "Karakterler",
+      "desc": "Yeni karakterler aç, her biri farklı oynar."
+    },
+    "harita": {
+      "name": "Harita",
+      "desc": "Bölümleri keşfet, her seviyede 3 yıldız topla."
+    }
+  },
+  "challenge": {
+    "title": "Meydan Okuma",
+    "intro": "Yeni: Haftalık\nMeydan Okuma!",
+    "win": "kazan:",
+    "specialCosmetic": "özel kozmetik",
+    "deadline": "{n} gün içinde tamamla — sonra ödül gider!",
+    "daysLeft": "{n} gün kaldı",
+    "hoursLeft": "Son {n} saat!",
+    "onlyThisWeek": "Ödül yalnızca bu hafta alınabilir — kaçırırsan gider!",
+    "weekReward": "Haftanın ödülü",
+    "cosmeticThisWeek": "Kozmetik · sadece bu hafta",
+    "claimed": "Bu haftanın ödülü alındı ✓",
+    "worn": "{name} giyildi!",
+    "yourCosmetics": "Kozmetiklerin"
+  },
+  "quests": {
+    "title": "Günlük Görevler",
+    "newIn": "Yeni görevlere {time}",
+    "resetIn": "Yenilenmesine {time}",
+    "bonusReady": "Günlük Bonus Hazır!",
+    "bonusClaimed": "Günlük bonus alındı ✓",
+    "claimFirst": "Önce görev ödüllerini al",
+    "completeAll": "Hepsini tamamla",
+    "bonus": "Bonus: {reward}",
+    "unitMin": "dk"
+  },
+  "time": {
+    "hm": "{h} sa {m} dk",
+    "dhm": "{d} gün {h} sa {m} dk"
+  },
+  "quest": {
+    "run_3": "3 run tamamla",
+    "kill_10": "10 düşman öldür",
+    "boss_1": "1 boss öldür",
+    "upgrade_2": "2 yükseltme al",
+    "ad_1": "1 reklam izle",
+    "play_5m": "5 dakika oyna",
+    "weapon_new": "Yeni bir silah dene",
+    "unlock_1": "Koleksiyondan 1 eşya aç",
+    "cards_3": "3 kart seç",
+    "char_1": "1 karakter değiştir",
+    "g_run": "3 run tamamla",
+    "g_oldur": "10 düşman öldür",
+    "g_boss": "1 boss öldür",
+    "h_run": "15 run tamamla",
+    "h_oldur": "1000 düşman öldür",
+    "h_boss": "7 boss öldür"
+  },
+  "weekly": {
+    "boss_10": "Bu hafta 10 boss öldür",
+    "run_20": "Bu hafta 20 run tamamla",
+    "weapons_5": "Bu hafta 5 farklı silah kullan",
+    "kill_50": "Bu hafta 50 düşman öldür"
+  },
+  "cosmetic": {
+    "altin_zirh": "Altın Zırh",
+    "kizil_pelerin": "Kızıl Pelerin",
+    "neon_aura": "Neon Aura",
+    "golge": "Gölge",
+    "ates_aurasi": "Ateş Aurası",
+    "buz_zirhi": "Buz Zırhı",
+    "yildiz_tozu": "Yıldız Tozu",
+    "efsane_ejder": "Efsanevi Ejder",
+    "deniz_kopugu": "Deniz Köpüğü",
+    "mercan_zirh": "Mercan Zırh",
+    "magara_isigi": "Mağara Işığı",
+    "cukur_parlamasi": "Çukur Parlaması",
+    "antik_altin": "Antik Altın",
+    "altin_skin": "Altın Skin",
+    "gumus_skin": "Gümüş Skin",
+    "neon_skin": "Neon Skin",
+    "karanlik_skin": "Karanlık Skin",
+    "ates_izi": "Ateş İzi",
+    "buz_izi": "Buz İzi",
+    "zehir_izi": "Zehir İzi",
+    "yildiz_izi": "Yıldız İzi",
+    "dalga_izi": "Dalga",
+    "kum_izi": "Kum",
+    "mercan_izi": "Mercan",
+    "kopuk_izi": "Köpük",
+    "konfeti": "Konfeti",
+    "balon": "Balon",
+    "yildiz_yagmuru": "Yıldız Yağmuru",
+    "tsunami_zafer": "Tsunami",
+    "kozmik_isik": "Kozmik Işık",
+    "zaman_tozu": "Zaman Tozu",
+    "atlantis_taci": "Atlantis Tacı"
+  },
+  "gem_shop_title": "Gem Al",
+  "shop": {
+    "balance": "Gem bakiyen",
+    "bonus": "+{n} bonus",
+    "popular": "En popüler",
+    "bestValue": "En iyi değer",
+    "added": "{n} gem eklendi!",
+    "failed": "Satın alma başarısız, tekrar dene",
+    "reason": {
+      "iptal": "İptal edildi",
+      "hata": "Mağaza hatası",
+      "magaza_yok": "Mağazaya bağlanılamadı",
+      "urun_yok": "Ürün şu an satışta değil",
+      "beklemede": "Onay bekleniyor"
+    },
+    "separately": "Ayrı ayrı:",
+    "now": "Şimdi: {price}"
+  },
+  "starter": {
+    "valueLine": "Bu paketin değeri {value}!",
+    "onlyNow": "Şimdi sadece {price}",
+    "title": "Sadece senin için",
+    "discount": "Başlangıç Paketi — %{n} indirim!",
+    "rareWeapon": "Rare silah",
+    "coin2x": "3 gün 2x coin",
+    "buyNow": "Şimdi Al",
+    "later": "Daha sonra",
+    "oneTime": "Tek seferlik · {time} kaldı",
+    "boostActive": "Başlangıç Paketi: 2x coin"
+  },
+  "noads": {
+    "active": "Reklamsız deneyim aktif ✓",
+    "note": "Ödüllü reklamlar isteğe bağlı olarak kalır"
+  },
+  "bp": {
+    "seasonName": "Sezon {n}",
+    "daysLeft": "{n} gün kaldı",
+    "levelXp": "Seviye {n}  ·  {xp}/{need} XP",
+    "maxLevel": "Maks seviye!",
+    "endingTitle": "Sezon bitiyor!",
+    "endingBody": "{n} gün kaldı — ödüllerini almayı unutma.",
+    "goTo": "Battle Pass'e git",
+    "seasonEndedBody": "Alınmamış ödüllerin hesabına eklendi. Kozmetiklerin kalıcı!",
+    "newSeason": "Sezon {n} başladı!",
+    "premiumPitch": "Premium yolda: {kz} kozmetik (1'i efsanevi) · {coin} coin · {gem} gem · {shard} karakter parçası",
+    "legendary": "Efsanevi",
+    "cosmetic": "Kozmetik",
+    "seasonLevel": "Sezon {s}  ·  Seviye {n}/{max}",
+    "free": "Ücretsiz",
+    "premium": "Premium",
+    "locked": "KİLİTLİ"
+  },
+  "hud": {
+    "score": "Skor",
+    "next": "Sıradaki",
+    "lvlShort": "Sv {n}"
+  },
+  "map": {
+    "chapter": "Bölüm {n}",
+    "levelTitle": "Bölüm {ch} · Seviye {n}",
+    "star1": "Seviyeyi tamamla",
+    "star2": "{sn} saniyeden kısa sürede bitir",
+    "star3": "{n} hasardan az al",
+    "boss": "Boss: {name}",
+    "bossLevel": "Bölüm boss'u: {name}",
+    "locked": "Önce önceki seviyeyi bitir",
+    "chapterLocked": "Bölüm {n} bitince açılır",
+    "chapterDone": "Bölüm Tamamlandı!",
+    "nextUnlocked": "Yeni bölüm açıldı: {name}",
+    "goNext": "Sonraki bölüme geç",
+    "starReward": "{n} yıldız ödülü!",
+    "best": "En iyi:",
+    "diff": {
+      "kolay": "Kolay",
+      "orta": "Orta",
+      "zor": "Zor",
+      "cok_zor": "Çok zor",
+      "efsanevi": "Efsanevi",
+      "kabus": "Kâbus",
+      "imkansiz": "İmkânsız",
+      "final": "Final"
+    },
+    "cond": {
+      "done": "Tamamlandı",
+      "notDone": "Tamamlanmadı",
+      "time": "Süre {v} sn (hedef {h})",
+      "damage": "Hasar {v} (hedef {h})"
+    },
+    "totalStarReward": "Haritada {n} ★ ödülü!",
+    "eliteBoss": "Elit boss: {name}"
+  },
+  "rarity": {
+    "common": "Sıradan",
+    "rare": "Nadir",
+    "epic": "Destansı",
+    "legendary": "Efsanevi"
+  },
+  "char": {
+    "details": "İncele",
+    "level": "Seviye {n}",
+    "tabLevel": "Seviye",
+    "tabStars": "Yıldız",
+    "tabSkills": "Yetenek Ağacı",
+    "hp": "Sağlık",
+    "damage": "Hasar",
+    "speed": "Hız",
+    "xp": "{xp}/{need} XP",
+    "maxLevel": "Maks seviye!",
+    "levelUpPieces": "Seviye Atla — {n} parça",
+    "pieces": "Yıldız parçası: {n}",
+    "m10": "10. seviye: özel yetenek yuvası (4. yetenekler)",
+    "m20": "20. seviye: tüm statlar +%10",
+    "m30": "30. seviye: ultimate yetenekler",
+    "starUp": "Yıldız Yükselt",
+    "starNeed": "{n}/{need} parça",
+    "starBonus": "Her yıldız: tüm statlar +%5",
+    "star5": "5. yıldız: özel altın görünüm",
+    "maxStars": "Maks yıldız!",
+    "branch": {
+      "attack": "Saldırı",
+      "defense": "Savunma",
+      "utility": "Yardım"
+    },
+    "skillLevel": "Seviye {n}/3",
+    "lock": {
+      "onceki": "Önce bu daldaki önceki yeteneği aç",
+      "seviye10": "10. karakter seviyesinde açılır",
+      "seviye30": "30. karakter seviyesinde açılır (ultimate)",
+      "maks": "Maks seviyede ✓",
+      "seviye25": "25. karakter seviyesinde açılır"
+    },
+    "payGem": "{n} gem",
+    "payPieces": "{n} parça",
+    "notEnough": "Yetersiz",
+    "levelUp": "{name} seviye {n}!",
+    "starUpDone": "{n} yıldız!",
+    "tabSignature": "İmza",
+    "savasci": "Savaşçı",
+    "okcu": "Okçu",
+    "buyucu": "Büyücü",
+    "ninja": "Ninja",
+    "robot": "Robot",
+    "denizci": "Denizci",
+    "balikci": "Balıkçı",
+    "deniz_kizi": "Deniz Kızı",
+    "yosun_adam": "Yosun Adam",
+    "yengec_adam": "Yengeç Adam",
+    "ahtapot": "Ahtapot",
+    "deniz_ejderi": "Deniz Ejderi"
+  },
+  "skill": {
+    "a1": {
+      "name": "Keskin Darbe",
+      "desc": "Seviye başına +%10 hasar"
+    },
+    "a2": {
+      "name": "Hızlı Ateş",
+      "desc": "Seviye başına +%15 ateş hızı"
+    },
+    "a3": {
+      "name": "Kritik Vuruş",
+      "desc": "Seviye başına %10 şansla 2x hasar"
+    },
+    "a4": {
+      "name": "Patlama",
+      "desc": "Ölen düşman çevresine 12 × seviye hasar verir"
+    },
+    "a5": {
+      "name": "Ultimate: Tsunami",
+      "desc": "Düzenli aralıklarla ekrandaki tüm düşmanlara hasar"
+    },
+    "d1": {
+      "name": "Sağlam Gövde",
+      "desc": "Seviye başına +%20 sağlık"
+    },
+    "d2": {
+      "name": "Zırh",
+      "desc": "Seviye başına %5 daha az hasar"
+    },
+    "d3": {
+      "name": "Yenilenme",
+      "desc": "Saniyede seviye kadar sağlık yeniler"
+    },
+    "d4": {
+      "name": "Kalkan",
+      "desc": "Düzenli olarak bir darbeyi emen kalkan; seviye arttıkça daha sık"
+    },
+    "d5": {
+      "name": "Ultimate: Dokunulmazlık",
+      "desc": "Sağlık %30'un altına düşünce 3 sn dokunulmazlık"
+    },
+    "u1": {
+      "name": "Çeviklik",
+      "desc": "Seviye başına +%10 hız"
+    },
+    "u2": {
+      "name": "Mıknatıs",
+      "desc": "Seviye başına XP toplama menzili +%25"
+    },
+    "u3": {
+      "name": "Hazine Avcısı",
+      "desc": "Seviye başına run coin'i +%10"
+    },
+    "u4": {
+      "name": "Ekstra Kart",
+      "desc": "Run başında seviye başına +1 kart"
+    },
+    "u5": {
+      "name": "Ultimate: Girdap",
+      "desc": "Düzenli aralıklarla haritadaki tüm XP'leri çeker"
+    },
+    "a6": {
+      "name": "Ölümcül Vuruş",
+      "desc": "Seviye başına %3 / %4 / %5 şansla anında öldürür (boss'ta %1: canın %15'i)"
+    },
+    "d6": {
+      "name": "Yenilenme",
+      "desc": "Saniyede +2 / +3,5 / +5 sağlık"
+    },
+    "u6": {
+      "name": "Hazine Sandığı",
+      "desc": "Her 10 / 8 / 6 düşmanda 1 coin düşer"
+    }
+  },
+  "sig": {
+    "kalkan_duvari": {
+      "name": "Kalkan Duvarı",
+      "desc": "{sure} saniye hiç hasar almazsın"
+    },
+    "coklu_ok": {
+      "name": "Çoklu Ok",
+      "desc": "{sure} saniye her atışta aynı anda 3 ok"
+    },
+    "zincirleme": {
+      "name": "Zincirleme",
+      "desc": "{sure} saniye her vuruş 3 düşmana atlar"
+    },
+    "golge_adim": {
+      "name": "Gölge Adım",
+      "desc": "{sure} saniye düşmanların içinden geçersin"
+    },
+    "asiri_yukleme": {
+      "name": "Aşırı Yükleme",
+      "desc": "{sure} saniye hasarın 2 katına çıkar"
+    },
+    "cooldown": "Bekleme: {n} sn",
+    "levels": "Bekleme (seviye 1 / 2 / 3): {a} · {b} · {c} sn",
+    "locked": "15. karakter seviyesinde açılır",
+    "howTo": "Run sırasında sol alttaki butona dokun",
+    "hazine_dalgasi": {
+      "name": "Hazine Dalgası",
+      "desc": "{sure} saniye tüm coinler sana akar, 2 kat sayılır"
+    },
+    "buyuk_av": {
+      "name": "Büyük Av",
+      "desc": "Tüm XP'yi çeker, {sure} saniye XP 2 kat"
+    },
+    "siren_sarkisi": {
+      "name": "Siren Şarkısı",
+      "desc": "{sure} saniye düşmanlar büyülenir: yavaşlar ve saldıramaz"
+    },
+    "kok_salma": {
+      "name": "Kök Salma",
+      "desc": "{sure} saniye %50 az hasar alır, can yenilersin"
+    },
+    "kiskac": {
+      "name": "Kıskaç",
+      "desc": "{sure} saniye çevrendeki düşmanları sürekli kıskaçlarsın"
+    },
+    "murekkep": {
+      "name": "Mürekkep Bulutu",
+      "desc": "{sure} saniye dokunulmaz olursun, çevren zehirlenir"
+    },
+    "tsunami": {
+      "name": "Tsunami",
+      "desc": "Dev dalga ekrandaki herkese büyük hasar verip iter"
+    }
+  },
+  "weapon": {
+    "alev_topu": "Alev Topu",
+    "buz_oku": "Buz Oku",
+    "yildirim": "Yıldırım",
+    "zehir_bulutu": "Zehir Bulutu",
+    "kara_delik": "Kara Delik",
+    "alev_bumerangi": "Alev Bumerangı",
+    "buz_firtinasi": "Buz Fırtınası",
+    "kara_zehir": "Kara Zehir",
+    "tabanca": "Tabanca",
+    "yay": "Yay",
+    "asa": "Asa",
+    "shuriken": "Shuriken",
+    "lazer": "Lazer",
+    "bumerang": "Bumerang",
+    "tas_atici": "Taş Atıcı",
+    "uc_disli_yaba": "Üç Dişli Yaba",
+    "balik_kilcigi": "Balık Kılçığı",
+    "asit_siringasi": "Asit Şırıngası",
+    "cift_bumerang": "Çift Bumerang",
+    "su_tabancasi": "Su Tabancası",
+    "lav_firlatici": "Lav Fırlatıcı",
+    "ses_dalgasi": "Ses Dalgası",
+    "mercan_mizragi": "Mercan Mızrağı",
+    "zaman_bukumu": "Zaman Bükümü",
+    "kiyamet": "Kıyamet",
+    "deniz_ejderi_nefesi": "Deniz Ejderi Nefesi"
+  },
+  "wdesc": {
+    "tabanca": "Temel silah: en yakın düşmana ateş eder",
+    "bumerang": "Etrafında döner, çoklu vuruş",
+    "alev_topu": "Yavaş ama yüksek hasarlı patlama",
+    "buz_oku": "Delip geçer ve düşmanı yavaşlatır",
+    "yildirim": "Düşmandan düşmana zincirleme hasar",
+    "zehir_bulutu": "Hedefte zehir bulutu: alan hasarı",
+    "kara_delik": "Düşmanları içine çeker ve ezer",
+    "alev_bumerangi": "Dönerken yakar",
+    "buz_firtinasi": "Donduran zincirleme yıldırım",
+    "kara_zehir": "Çeker ve zehirler",
+    "tas_atici": "Yavaş ama tek hedefe yüksek hasar",
+    "uc_disli_yaba": "Yakın dövüş: önündeki yayı savurur, iter",
+    "balik_kilcigi": "Çok hızlı, aynı anda 3 kılçık",
+    "asit_siringasi": "Zehirler ve yavaşlatır",
+    "cift_bumerang": "İki bumerang etrafında döner",
+    "su_tabancasi": "Çok hızlı atış, düşmanı geri iter",
+    "lav_firlatici": "Alan hasarı + yanma",
+    "ses_dalgasi": "Koni dalga: iter ve sersemletir",
+    "mercan_mizragi": "Yüksek delme: sırayla 5 düşman",
+    "zaman_bukumu": "Etrafındaki düşmanlar %50 yavaşlar",
+    "kiyamet": "30 sn'de bir ekrandaki herkese dev hasar",
+    "deniz_ejderi_nefesi": "Ateş + su: sürekli koni nefes"
+  },
+  "evo": {
+    "t1": "Parlama: yeni görünüm, +%20 hasar",
+    "tabanca": {
+      "2": "Delici mermi",
+      "3": "Patlayan mermi (alan)",
+      "4": "Ultimate: üçlü atış",
+      "1": "Parlama: yeni görünüm, +%20 hasar"
+    },
+    "bumerang": {
+      "1": "Çift Bumerang",
+      "2": "Dönüş hızı +%50",
+      "3": "Geri dönerken de vurur",
+      "4": "4 Bumerang + Patlama"
+    },
+    "alev_topu": {
+      "1": "Alev İzi",
+      "2": "Patlama alanı +%50",
+      "3": "Yanma hasarı (DoT)",
+      "4": "Meteor Yağmuru: 3 alev topu aynı anda"
+    },
+    "buz_oku": {
+      "1": "Yavaşlatma süresi +%50",
+      "2": "%20 donma şansı",
+      "3": "Donmuş düşman patlar (alan)",
+      "4": "Buz Fırtınası: ekranı kaplar"
+    },
+    "yildirim": {
+      "1": "2 düşmana atlar",
+      "2": "3 düşmana atlar",
+      "3": "%20 şok: düşman saldıramaz",
+      "4": "Zincirleme Fırtına: 5 düşmana atlar"
+    },
+    "zehir_bulutu": {
+      "1": "Alan +%30",
+      "2": "Zehir hasarı +%50",
+      "3": "Zehir düşmandan düşmana yayılır",
+      "4": "Ölümcül Bulut: ekranı kaplar"
+    },
+    "kara_delik": {
+      "1": "Çekim gücü +%50",
+      "2": "Çekilen düşmanlar hasar alır",
+      "3": "Patlama: çekim bitince alan hasarı",
+      "4": "Süper Kütleçekim: tüm ekranı çeker"
+    },
+    "tas_atici": {
+      "1": "Hızlı taş",
+      "2": "Sersemletici taş",
+      "3": "Kaya patlaması (alan)",
+      "4": "Taş yağmuru: üçlü atış"
+    },
+    "uc_disli_yaba": {
+      "1": "Geniş savuruş",
+      "2": "Güçlü itiş",
+      "3": "Uzun yaba",
+      "4": "Çift saplama"
+    },
+    "balik_kilcigi": {
+      "1": "Beşli atış",
+      "2": "Delici kılçık",
+      "3": "Zehirli kılçık",
+      "4": "Kılçık fırtınası: %40 hızlı"
+    },
+    "asit_siringasi": {
+      "1": "Güçlü asit",
+      "2": "Asit sıçraması (alan)",
+      "3": "Asit düşmandan düşmana yayılır",
+      "4": "Üçlü şırınga"
+    },
+    "cift_bumerang": {
+      "1": "Dönüş hızı +%30",
+      "2": "Gidip gelir",
+      "3": "Dört bumerang",
+      "4": "Alevli bumeranglar"
+    },
+    "su_tabancasi": {
+      "1": "Basınçlı su: itme +%50",
+      "2": "Islanan düşman yavaşlar",
+      "3": "Tazyik: delip geçer",
+      "4": "Hortum: üçlü akış"
+    },
+    "lav_firlatici": {
+      "1": "Patlama alanı +%30",
+      "2": "Lav havuzu bırakır",
+      "3": "Eriten lav: yanma +%80",
+      "4": "Volkan: 3 hedef aynı anda"
+    },
+    "ses_dalgasi": {
+      "1": "Geniş dalga",
+      "2": "Uzun sersemletme",
+      "3": "Uzak yankı",
+      "4": "Şok dalgası: 360°"
+    },
+    "mercan_mizragi": {
+      "1": "Daha derin delme",
+      "2": "Mercan dikeni (zehir)",
+      "3": "Her vuruşta patlar",
+      "4": "Mızrak yağmuru: üçlü"
+    },
+    "zaman_bukumu": {
+      "1": "Alan +%30",
+      "2": "Zaman donması: %8 dondurma",
+      "3": "Zaman aşınması: hasar 2 kat",
+      "4": "Zamanı durdur: 12 sn'de bir 2 sn"
+    },
+    "kiyamet": {
+      "1": "Daha sık: bekleme −%15",
+      "2": "Yıkım: hasar +%50",
+      "3": "Kül yağmuru: yanma",
+      "4": "Son gün: bekleme −%30"
+    },
+    "deniz_ejderi_nefesi": {
+      "1": "Geniş koni",
+      "2": "Ateşli nefes: yanma",
+      "3": "Uzun nefes",
+      "4": "Buhar fırtınası: yavaşlatır, +%30 hasar"
+    }
+  },
+  "wpn": {
+    "levelOf": "Seviye {n}/20",
+    "at5": "Sv 5'te",
+    "at10": "Sv 10'da",
+    "at15": "Sv 15'te",
+    "at20": "Sv 20'de",
+    "levelsAvailable": "{n} seviye atlanabilir",
+    "effect": "Özel efekt",
+    "noEffect": "yok (Sv 5'te ilk evrim)",
+    "piecesLevel": "Parça: {n}/{need} (sonraki seviye)",
+    "piecesEvo": "{n}/{need} parça (evrim için)",
+    "newEvo": "YENİ EVRİM: {name}!",
+    "select": {
+      "locked": "10. seviyede açılır",
+      "title": "Silah Seçimi",
+      "main": "Ana silah",
+      "secondary": "İkincil silah",
+      "secondaryLater": "Run'da 10. seviyede gelir",
+      "secondaryReady": "Karakter Sv 10+: baştan aktif",
+      "none": "Boş",
+      "start": "Başla",
+      "hint": "Bir slota dokun, sonra silah seç"
+    },
+    "level": "Seviye {n}/{cap}",
+    "damage": "Hasar",
+    "fireRate": "Ateş hızı",
+    "range": "Menzil",
+    "perSec": "/sn",
+    "levelUp": "Seviye Atla — {n} parça",
+    "evolve": "Evrim — {n} parça",
+    "evolved": "Evrim {n}!",
+    "capReached": "Sv {n} sınırı: devam etmek için evrim gerekli",
+    "maxEvo": "Ultimate form!",
+    "fusion": "Füzyon",
+    "fuse": "Birleştir",
+    "fusionOnly": "Yalnızca füzyonla açılır",
+    "owned": "Sahipsin ✓"
+  },
+  "col": {
+    "tabWeapons": "Silahlar",
+    "tabFusion": "Füzyon",
+    "characters": "Karakterler",
+    "weapons": "Silahlar",
+    "selected": "SEÇİLİ",
+    "orAds": "veya ▶ {n}/{max}",
+    "shards": "{n}/{max} parça",
+    "newCharsIn": "Yeni karakterler: {when}",
+    "openChest": "Sandık Aç · {cost}",
+    "free": "BEDAVA",
+    "odds": "Olasılıklar: {list}",
+    "hint": "Seçili karakterle oynarsın; açık silahlar run içinde kart olarak çıkar.",
+    "howUnlock": "Nasıl açmak istersin?",
+    "gemsNeeded": "{n} gem gerekli",
+    "tabCosmetics": "Kozmetik"
+  },
+  "fusion": {
+    "req": "Gerekli: {a} + {b} sv {lvl} (Evrim {evo}) · {parca} parça · {gem} gem",
+    "owned": "Açıldı ✓"
+  },
+  "upgrade": {
+    "damage": {
+      "name": "Hasar",
+      "desc": "Seviye başına +5 hasar"
+    },
+    "max_hp": {
+      "name": "Sağlık",
+      "desc": "Seviye başına +10 maksimum sağlık"
+    },
+    "start_bonus": {
+      "name": "Başlangıç Kartı",
+      "desc": "Run başında seviye başına +1 kart"
+    },
+    "level": "Seviye {n}/{max}  ·  şu an +{v}",
+    "max": "MAKS",
+    "noCoins": "Yeterli coin yok",
+    "short": "Sv {n}/{max} · {v}",
+    "krit_sans": {
+      "name": "Kritik Şans",
+      "desc": "Seviye başına +%2 kritik şansı"
+    },
+    "krit_hasar": {
+      "name": "Kritik Hasar",
+      "desc": "Seviye başına +%10 kritik hasarı"
+    },
+    "hareket_hizi": {
+      "name": "Hareket Hızı",
+      "desc": "Seviye başına +%3 hareket hızı"
+    },
+    "xp_kazanim": {
+      "name": "XP Kazanımı",
+      "desc": "Seviye başına +%5 XP"
+    },
+    "coin_kazanim": {
+      "name": "Coin Kazanımı",
+      "desc": "Seviye başına +%5 coin"
+    },
+    "baslangic_cani": {
+      "name": "Başlangıç Canı",
+      "desc": "Run başında seviye başına +10 ek sağlık (kalkan)"
+    },
+    "baslangic_silah": {
+      "name": "Başlangıç Silah Seviyesi",
+      "desc": "Silahların run'a seviye başına +1 seviyeyle başlar"
+    },
+    "ates_hizi": {
+      "name": "Ateş Hızı",
+      "desc": "Seviye başına +%5 ateş hızı"
+    },
+    "mermi_hizi": {
+      "name": "Mermi Hızı",
+      "desc": "Seviye başına +%10 mermi hızı"
+    },
+    "menzil": {
+      "name": "Menzil",
+      "desc": "Seviye başına +%5 menzil"
+    },
+    "sans": {
+      "name": "Şans",
+      "desc": "Seviye başına +%5 düşme oranı"
+    },
+    "altin_sans": {
+      "name": "Altın Şansı",
+      "desc": "Seviye başına +%10 boss ganimeti"
+    }
+  },
+  "cos": {
+    "title": "Kozmetikler",
+    "owned": "Sahip olunan: {n} / {max}",
+    "cat": {
+      "hepsi": "Tümü",
+      "aura": "Aura",
+      "skin": "Skin",
+      "silahIzi": "Silah İzi",
+      "ayakIzi": "Ayak İzi",
+      "zafer": "Zafer"
+    },
+    "equip": "Kuşan",
+    "equipped": "Kuşanıldı",
+    "cond": {
+      "stars": "Haritada {n} ★",
+      "chapter": "Bölüm {n}: {s} ★",
+      "bpPremium": "Battle Pass premium Sv {n}",
+      "bpFree": "Battle Pass Sv {n}",
+      "chest": "Sandıktan çıkar",
+      "weekly": "Haftalık meydan okuma"
+    }
+  },
+  "boss": {
+    "phase": "{name} — Faz {n}!",
+    "reborn": "Küllerinden yeniden doğdu!"
+  },
+  "eq": {
+    "title": "Ekipman",
+    "menu": "Ekipman",
+    "noSet": "Set bonusu yok — aynı setten 2 parça kuşan",
+    "total": "Toplam bonus",
+    "inventory": "Envanter",
+    "empty": "Henüz ekipman yok. Run, boss ve görevlerden düşer.",
+    "equippedShort": "Kuşanılı",
+    "level": "Seviye {n}/10",
+    "setOf": "Set: {name}",
+    "copies": "Aynı ekipmandan {n}/3",
+    "equip": "Kuşan",
+    "unequip": "Çıkar",
+    "upgrade": "Yükselt",
+    "needCopies": "Yükseltmek için 3 aynı ekipman gerekli",
+    "upgraded": "Ekipman seviye {n}!",
+    "hp": "Sağlık",
+    "damage": "Hasar",
+    "speed": "Hız",
+    "crit": "Kritik",
+    "critDmg": "Kritik hasar",
+    "slot": {
+      "helmet": "Miğfer",
+      "armor": "Zırh",
+      "gloves": "Eldiven",
+      "boots": "Bot",
+      "necklace": "Kolye",
+      "ring": "Yüzük"
+    },
+    "reward": "{r} ekipman",
+    "revived": "Atlantis seti: yeniden doğdun!"
+  },
+  "run": {
+    "equipment": "Yeni ekipman: {list}"
+  },
+  "eqset": {
+    "mercan_muhafiz": "Mercan Muhafız",
+    "dalga_avcisi": "Dalga Avcısı",
+    "derin_akinti": "Derin Akıntı",
+    "firtina": "Fırtına",
+    "atlantis": "Atlantis",
+    "kozmik": "Kozmik"
+  },
+  "gacha": {
+    "title": "Sandıklar",
+    "menu": "Sandık",
+    "chest": {
+      "common": "Sıradan Sandık",
+      "rare": "Nadir Sandık",
+      "epic": "Destansı Sandık",
+      "legendary": "Efsanevi Sandık"
+    },
+    "inc": {
+      "pieces": "{n} karakter parçası",
+      "char": "%{p} yeni karakter",
+      "charSure": "Garantili yeni karakter",
+      "wpn": "%{p} yeni silah",
+      "wpnSure": "Garantili yeni silah",
+      "eq": "%{p} {r} ekipman"
+    },
+    "pity": "Garanti: {n}/{max} ({k} kaldı) · {odul}",
+    "pityChar": "yeni karakter",
+    "pityEq": "efsanevi ekipman",
+    "pityHit": "GARANTİ",
+    "open": "Aç",
+    "open10": "10x Aç",
+    "notEnough": "Yetersiz bakiye: {n} {cur} gerekli",
+    "new": "YENİ!",
+    "odds": "Olasılıklar her sandık kartında yazar. Garanti sayacı nadir ödül gelince sıfırlanır.",
+    "card": {
+      "pieces": "{n} parça",
+      "wpnPieces": "{n} silah parçası"
+    },
+    "kind": {
+      "parca": "Karakter parçası",
+      "yildizParca": "Yıldız parçası",
+      "karakter": "Karakter",
+      "silah": "Silah",
+      "silahParca": "Silah parçası",
+      "ekipman": "Ekipman"
+    }
+  }
+}

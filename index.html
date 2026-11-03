@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0F1020">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>GameFactory</title>
+  <link rel="icon" href="data:,">
+  <style>
+    /* Sayfa hiç kaymaz; oyun alanı çentik/ana ekran çubuğu dışındaki güvenli alana sabitlenir.
+       (Kayan ya da sonradan yerleşen bir sayfa, dokunma noktası ile oyunun algıladığı nokta arasında fark yaratır.) */
+    html, body { margin: 0; position: fixed; inset: 0; background: #0F1020; overflow: hidden;
+      overscroll-behavior: none; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+    #oyun { position: fixed; top: env(safe-area-inset-top); right: env(safe-area-inset-right);
+      bottom: env(safe-area-inset-bottom); left: env(safe-area-inset-left); }
+    canvas { display: block; -webkit-tap-highlight-color: transparent; }
+  </style>
+</head>
+<body>
+  <div id="oyun"></div>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

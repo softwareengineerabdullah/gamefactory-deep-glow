@@ -1,0 +1,147 @@
+{
+  "game": {
+    "subtitle": "Sobrevive, mejora, vuelve"
+  },
+  "starter": {
+    "body": "500 monedas + 100 gemas\n¡Solo una vez, 72 horas!"
+  },
+  "run": {
+    "over": "Partida terminada",
+    "cleared": "¡Zona despejada!",
+    "survived": "¡Sobreviviste!",
+    "stats": "{time}  ·  {kills} enemigos  ·  Nivel {lvl}",
+    "bpXp": "Pase +{xp} XP",
+    "bpTier": "  →  ¡Nivel {n}!",
+    "charXp": "{name} +{xp} XP · Nv {lvl}",
+    "starPieces": "+{n} fragmentos",
+    "weaponPieces": "+{n} fragmentos de arma",
+    "weaponPiecesFor": "+{n} frag. ({name})"
+  },
+  "death": {
+    "title": "¡Has muerto!",
+    "continue": "¿Quieres\ncontinuar?"
+  },
+  "hud": {
+    "lvl": "Nv {n}",
+    "kills": "{n} enemigos",
+    "boss": "¡JEFE!"
+  },
+  "hint": {
+    "surrounded": "¡Rodeado!",
+    "bossDown": "¡Jefe {n}/{max} derrotado!",
+    "arenaClosed": "¡La arena está sellada! No hay salida hasta que caiga el jefe",
+    "riskyDeal": "¡Trato arriesgado! 60 s: más enemigos, más recompensas",
+    "current": "¡Corriente! Te está arrastrando",
+    "meteor": "¡Lluvia de meteoros!",
+    "darkness": "¡Cae la oscuridad! Aumenta tu luz"
+  },
+  "cards": {
+    "startBonus": "Bonus inicial",
+    "oneMore": "¡Una carta más!",
+    "pickN": "Elegirás {n} cartas",
+    "newWeapon": "Nuevo: {name}",
+    "newWeaponDesc": "Lleva otra arma de tu colección",
+    "weaponUp": "Mejorar: {name}",
+    "weaponUpDesc": "Nv {n} (esta partida): +10% daño, +5% cadencia",
+    "secondArrived": "¡Arma secundaria: {name}!",
+    "fusionTry": "Probar fusión: {name}",
+    "fusionTryDesc": "{a} + {b} se fusionan en esta partida"
+  },
+  "card": {
+    "hasar": {
+      "name": "Daño +",
+      "desc": "Todas las armas un 20% más fuertes"
+    },
+    "atesHizi": {
+      "name": "Cadencia +",
+      "desc": "Las armas disparan un 15% más rápido"
+    },
+    "yeniSilah": {
+      "name": "Arma nueva"
+    },
+    "can": {
+      "name": "Salud +",
+      "desc": "+20 de salud máx. y curación total"
+    },
+    "hiz": {
+      "name": "Velocidad +",
+      "desc": "Corres un 10% más rápido"
+    },
+    "miknatis": {
+      "name": "Imán +",
+      "desc": "Atraes XP un 40% más lejos"
+    },
+    "silahYukselt": {
+      "name": "Mejorar arma"
+    },
+    "fuzyonDene": {
+      "name": "Probar fusión"
+    },
+    "bahis": {
+      "name": "Trato arriesgado",
+      "desc": "60 s: 40 % más enemigos, 60 % más XP y monedas"
+    }
+  },
+  "boss": {
+    "stage_01": "Zombi gigante",
+    "stage_02": "Guardián del bosque",
+    "stage_03": "Señor de la cueva",
+    "stage_04": "Rey de la arena",
+    "stage_05": "Gigante de fuego",
+    "kum_yengeci": "Cangrejo de arena",
+    "dev_ahtapot": "Pulpo gigante",
+    "mercan_muhafizi": "Guardián de coral",
+    "mercan_golemi": "Gólem de coral",
+    "magara_bekcisi": "Guardián de la cueva",
+    "magara_ejderi": "Dragón de la cueva",
+    "cukur_avcisi": "Cazador de la fosa",
+    "leviathan": "Leviatán",
+    "harabe_muhafizi": "Guardián de las ruinas",
+    "antik_bekci": "Centinela antiguo",
+    "yildiz_denizanasi": "Medusa estelar",
+    "kozmik_balina": "Ballena cósmica",
+    "saat_muhafizi": "Guardián del reloj",
+    "zaman_bekcisi": "Guardián del tiempo",
+    "atlantis_muhafizi": "Guardia atlante",
+    "atlantis_krali": "Rey de Atlántida",
+    "golge_leviathan": "Leviatán sombrío",
+    "mercan_anka": "Fénix de coral",
+    "derin_deniz_ejderi": "Dragón abisal",
+    "karanlik_ahtapot": "Pulpo oscuro"
+  },
+  "chapter": {
+    "1": "Mar profundo",
+    "2": "Arrecife de coral",
+    "3": "Cueva oscura",
+    "4": "Fosa oceánica",
+    "5": "Ruinas antiguas",
+    "6": "Océano cósmico",
+    "7": "Fosa del tiempo",
+    "8": "Atlántida, la ciudad perdida"
+  },
+  "tut": {
+    "move": "Muévete con el joystick de abajo a la derecha",
+    "autoFire": "¡Disparo automático! Solo esquiva.",
+    "bossAt60": "El jefe llega a los 60 segundos…"
+  },
+  "deep": {
+    "menu": "Inmersión profunda",
+    "title": "INMERSIÓN PROFUNDA",
+    "result": "Puntos {score}  ·  Récord {best}",
+    "share": "Compartir puntos",
+    "score": "PUNTOS",
+    "stats": "{time} resistido · {kills} enemigos · {boss} jefes",
+    "level": "Nivel {lvl}",
+    "challenge": "¿Cuánto aguantarás?",
+    "tag": "Deep Glow: Survivor",
+    "text": "Hice {score} puntos en la Inmersión profunda de Deep Glow: Survivor ({time}, {boss} jefes). ¿Cuánto aguantarás?",
+    "copied": "Puntos copiados"
+  },
+  "drop": {
+    "coin": "Tesoro",
+    "can": "Curación",
+    "miknatis": "Imán",
+    "bomba": "Explosión",
+    "xp": "Oleada de luz"
+  }
+}

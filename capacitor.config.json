@@ -1,0 +1,17 @@
+{
+  "appId": "com.tolakstudio.deepglow",
+  "appName": "Deep Glow",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#03070D",
+    "scrollEnabled": false
+  },
+  "backgroundColor": "#03070D",
+  "android": {
+    "backgroundColor": "#03070D"
+  }
+}

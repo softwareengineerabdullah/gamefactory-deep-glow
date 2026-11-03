@@ -1,0 +1,34 @@
+{
+  "name": "gamefactory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Tolak Studio GameFactory — tek çekirdek, değişen template'lerle seri mobil oyun üretimi",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "yeni": "node scripts/yeni-template.mjs",
+    "cap:sync": "vite build && cap sync",
+    "cap:ios": "vite build && cap sync ios && cap open ios",
+    "cap:android": "vite build && cap sync android && cap open android",
+    "test:e2e:survivor": "node tests/e2e/survivor.e2e.mjs",
+    "admob:rapor": "node tools/admob-gelir-raporu.mjs",
+    "test:e2e": "node --test --test-timeout=90000 tests/scrap-car-tycoon.spec.js"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^7.2.0",
+    "@capacitor/android": "^7.4.0",
+    "@capacitor/core": "^7.4.0",
+    "@capacitor/device": "^7.0.2",
+    "@capacitor/ios": "^7.4.0",
+    "cordova-plugin-purchase": "^13.19.1",
+    "phaser": "^3.90.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.0",
+    "playwright-core": "^1.56.1",
+    "vite": "^6.3.5"
+  }
+}

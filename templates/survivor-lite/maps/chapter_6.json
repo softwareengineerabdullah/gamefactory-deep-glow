@@ -1,0 +1,691 @@
+{
+ "no": 6,
+ "ad": "Kozmik Okyanus",
+ "zorluk": "kabus",
+ "tema": {
+  "zemin": [
+   "#0d0221",
+   "#1b0b3a"
+  ],
+  "renk": "#9d8cff"
+ },
+ "boss": {
+  "id": "kozmik_balina",
+  "ad": "Kozmik Balina",
+  "renk": "#9d8cff",
+  "can": 3.8,
+  "boyut": 2.1
+ },
+ "kozmetik": "kozmik_isik",
+ "seviyeler": [
+  {
+   "id": "6-1",
+   "bolum": 6,
+   "index": 1,
+   "sure": 190,
+   "carpan": 5.5,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 32,
+    "adet": 20
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 0.9,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    190
+   ],
+   "yildiz": {
+    "sureSn": 235,
+    "hasar": 48
+   }
+  },
+  {
+   "id": "6-2",
+   "bolum": 6,
+   "index": 2,
+   "sure": 195,
+   "carpan": 5.58,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 31,
+    "adet": 21
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 0.92,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    195
+   ],
+   "yildiz": {
+    "sureSn": 240,
+    "hasar": 47
+   }
+  },
+  {
+   "id": "6-3",
+   "bolum": 6,
+   "index": 3,
+   "sure": 195,
+   "carpan": 5.66,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 31,
+    "adet": 21
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 0.93,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    195
+   ],
+   "yildiz": {
+    "sureSn": 240,
+    "hasar": 47
+   }
+  },
+  {
+   "id": "6-4",
+   "bolum": 6,
+   "index": 4,
+   "sure": 200,
+   "carpan": 5.74,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 30,
+    "adet": 22
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 0.95,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    200
+   ],
+   "yildiz": {
+    "sureSn": 245,
+    "hasar": 46
+   }
+  },
+  {
+   "id": "6-5",
+   "bolum": 6,
+   "index": 5,
+   "sure": 200,
+   "carpan": 5.82,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 30,
+    "adet": 22
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 0.96,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    200
+   ],
+   "yildiz": {
+    "sureSn": 245,
+    "hasar": 45
+   }
+  },
+  {
+   "id": "6-6",
+   "bolum": 6,
+   "index": 6,
+   "sure": 205,
+   "carpan": 5.89,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 29,
+    "adet": 23
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 0.98,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    205
+   ],
+   "yildiz": {
+    "sureSn": 250,
+    "hasar": 44
+   }
+  },
+  {
+   "id": "6-7",
+   "bolum": 6,
+   "index": 7,
+   "sure": 205,
+   "carpan": 5.97,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 29,
+    "adet": 23
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 0.99,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    205
+   ],
+   "yildiz": {
+    "sureSn": 250,
+    "hasar": 44
+   }
+  },
+  {
+   "id": "6-8",
+   "bolum": 6,
+   "index": 8,
+   "sure": 210,
+   "carpan": 6.05,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 28,
+    "adet": 24
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.01,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    210
+   ],
+   "yildiz": {
+    "sureSn": 255,
+    "hasar": 43
+   }
+  },
+  {
+   "id": "6-9",
+   "bolum": 6,
+   "index": 9,
+   "sure": 215,
+   "carpan": 6.13,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 28,
+    "adet": 24
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.03,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    215
+   ],
+   "yildiz": {
+    "sureSn": 260,
+    "hasar": 42
+   }
+  },
+  {
+   "id": "6-10",
+   "bolum": 6,
+   "index": 10,
+   "sure": 215,
+   "carpan": 6.21,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 27,
+    "adet": 25
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.04,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    215
+   ],
+   "yildiz": {
+    "sureSn": 260,
+    "hasar": 41
+   }
+  },
+  {
+   "id": "6-11",
+   "bolum": 6,
+   "index": 11,
+   "sure": 220,
+   "carpan": 6.29,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 27,
+    "adet": 25
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.06,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    220
+   ],
+   "yildiz": {
+    "sureSn": 265,
+    "hasar": 41
+   }
+  },
+  {
+   "id": "6-12",
+   "bolum": 6,
+   "index": 12,
+   "sure": 220,
+   "carpan": 6.37,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 26,
+    "adet": 26
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.07,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    220
+   ],
+   "yildiz": {
+    "sureSn": 265,
+    "hasar": 40
+   }
+  },
+  {
+   "id": "6-13",
+   "bolum": 6,
+   "index": 13,
+   "sure": 225,
+   "carpan": 6.45,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 26,
+    "adet": 26
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.09,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    225
+   ],
+   "yildiz": {
+    "sureSn": 270,
+    "hasar": 39
+   }
+  },
+  {
+   "id": "6-14",
+   "bolum": 6,
+   "index": 14,
+   "sure": 230,
+   "carpan": 6.53,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 26,
+    "adet": 27
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.11,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    230
+   ],
+   "yildiz": {
+    "sureSn": 275,
+    "hasar": 38
+   }
+  },
+  {
+   "id": "6-15",
+   "bolum": 6,
+   "index": 15,
+   "sure": 230,
+   "carpan": 6.61,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 26,
+    "adet": 27
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.12,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    230
+   ],
+   "yildiz": {
+    "sureSn": 275,
+    "hasar": 38
+   }
+  },
+  {
+   "id": "6-16",
+   "bolum": 6,
+   "index": 16,
+   "sure": 235,
+   "carpan": 6.68,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 26,
+    "adet": 28
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.14,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    235
+   ],
+   "yildiz": {
+    "sureSn": 280,
+    "hasar": 37
+   }
+  },
+  {
+   "id": "6-17",
+   "bolum": 6,
+   "index": 17,
+   "sure": 235,
+   "carpan": 6.76,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 26,
+    "adet": 28
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.15,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    235
+   ],
+   "yildiz": {
+    "sureSn": 280,
+    "hasar": 36
+   }
+  },
+  {
+   "id": "6-18",
+   "bolum": 6,
+   "index": 18,
+   "sure": 240,
+   "carpan": 6.84,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 26,
+    "adet": 29
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.17,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    240
+   ],
+   "yildiz": {
+    "sureSn": 285,
+    "hasar": 35
+   }
+  },
+  {
+   "id": "6-19",
+   "bolum": 6,
+   "index": 19,
+   "sure": 240,
+   "carpan": 6.92,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 26,
+    "adet": 29
+   },
+   "boss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.18,
+    "boyut": 1.0
+   },
+   "bosslar": [
+    240
+   ],
+   "yildiz": {
+    "sureSn": 285,
+    "hasar": 35
+   }
+  },
+  {
+   "id": "6-20",
+   "bolum": 6,
+   "index": 20,
+   "sure": 275,
+   "carpan": 7.0,
+   "dusmanlar": {
+    "zombi": 1.0,
+    "yarasa": 1.0,
+    "golem": 0.34
+   },
+   "yarasaSn": 5,
+   "golemSn": 25,
+   "dalga": {
+    "aralikSn": 26,
+    "adet": 30
+   },
+   "boss": {
+    "id": "kozmik_balina",
+    "ad": "Kozmik Balina",
+    "renk": "#9d8cff",
+    "can": 3.8,
+    "boyut": 2.1,
+    "tip": "final"
+   },
+   "bosslar": [
+    151,
+    275
+   ],
+   "araBoss": {
+    "id": "yildiz_denizanasi",
+    "ad": "Yıldız Denizanası",
+    "renk": "#c8b6ff",
+    "tip": "mini",
+    "can": 1.3,
+    "boyut": 1.1
+   },
+   "yildiz": {
+    "sureSn": 350,
+    "hasar": 34
+   }
+  }
+ ]
+}

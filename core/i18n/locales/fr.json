@@ -1,0 +1,995 @@
+{
+  "btn": {
+    "play": "JOUER",
+    "levels": "Niveaux",
+    "settings": "Réglages",
+    "back": "Retour",
+    "continue": "Continuer",
+    "continueOn": "Continuer",
+    "buy": "Acheter",
+    "watch": "Regarder",
+    "later": "Plus tard",
+    "maybeLater": "Plus tard",
+    "language": "Langue",
+    "great": "Génial !",
+    "cancel": "Annuler",
+    "noThanks": "Non merci",
+    "claim": "PRENDRE",
+    "claimReward": "Récupérer",
+    "letsGo": "C'est parti !",
+    "mainMenu": "Menu principal",
+    "restart": "Recommencer",
+    "playAgain": "Rejouer",
+    "retry": "Réessayer",
+    "nextLevel": "Niveau suivant",
+    "toMenu": "Retour au menu",
+    "select": "Choisir",
+    "resetStreak": "Réinitialiser"
+  },
+  "tab": {
+    "play": "Jouer",
+    "upgrade": "Améliorer",
+    "collection": "Collection",
+    "quests": "Quêtes",
+    "daily": "Quotidien",
+    "pass": "Passe",
+    "challenge": "Défi",
+    "battlePass": "Passe de combat",
+    "soon": "Bientôt",
+    "new": "NOUVEAU",
+    "map": "Carte"
+  },
+  "settings": {
+    "music": "Musique",
+    "sfx": "Effets",
+    "haptics": "Vibrations",
+    "on": "Oui",
+    "off": "Non",
+    "toggle": "{name} : {state}",
+    "languageTitle": "Langue / Language",
+    "restore": "Restaurer les achats",
+    "checking": "Vérification…",
+    "processing": "Traitement…",
+    "noAdsOwned": "Sans pub ✓",
+    "noAdsThanks": "Merci ! Pubs supprimées.",
+    "restored": "Achats restaurés.",
+    "nothingToRestore": "Aucun achat à restaurer."
+  },
+  "pause": {
+    "title": "Pause"
+  },
+  "result": {
+    "lose": "Presque...",
+    "score": "Score : {n}",
+    "allDone": "Tous les niveaux finis !"
+  },
+  "reward": {
+    "title": "Récompense !",
+    "congrats": "Bravo !",
+    "claimed": "Récompense reçue !",
+    "newFeature": "NOUVELLE FONCTION !",
+    "newFeatures": "NOUVELLES FONCTIONS !",
+    "levelUp": "Niveau supérieur !",
+    "streakBroken": "Série perdue",
+    "gift": "Cadeau : {reward}",
+    "newWeapon": "Nouvelle arme : {name} !",
+    "doubled": "2x obtenu ✓",
+    "packBought": "Pack acheté !",
+    "seasonEnd": "Saison {n} terminée !",
+    "questDone": "Quête terminée !",
+    "chestOpened": "Coffre ouvert !",
+    "firstChestFree": "1er coffre gratuit !",
+    "wheel": "Gain de la roue !",
+    "dayReward": "Récompense jour {n}",
+    "tierReward": "Récompense palier {n}",
+    "dailyBonus": "Bonus du jour !",
+    "energyPlus": "+1 vie",
+    "equipment": "Nouvel équipement : {name}"
+  },
+  "cur": {
+    "coin": "pièces",
+    "gem": "gemmes",
+    "energy": "vie",
+    "shard": "fragments",
+    "charShard": "fragments de perso",
+    "rareWeapon": "arme rare",
+    "unlocked": "{name} débloqué !",
+    "starPiece": "fragments d'étoile",
+    "weaponPiece": "fragments d'arme"
+  },
+  "ad": {
+    "revive": "▶ Pub : ressusciter",
+    "reviveFirst": "▶ Pub et ressusciter",
+    "coin2x": "▶ 2x pièces (pub)",
+    "energy": "▶ Pub : +1 vie",
+    "energyLeft": "▶ Pub +1 vie ({n})",
+    "watchContinue": "▶ Regarder et continuer",
+    "loading": "Chargement de la pub…",
+    "preparing": "Préparation de la pub…",
+    "notReady": "Pub indisponible",
+    "noneLeftToday": "Plus de pubs aujourd'hui",
+    "limitToday": "Plus d'essais aujourd'hui",
+    "saveStreak": "▶ Pub : sauver la série",
+    "doubleReward": "▶ Pub : récompense x2",
+    "progress": "▶ Pub  ({n}/{max})"
+  },
+  "offer": {
+    "uses": "▶ {name}  (reste {n})",
+    "chest": "Coffre du jour",
+    "wheel": "Roue",
+    "energy": "Vie +1",
+    "limited": "OFFRE LIMITÉE",
+    "timeLeft": "Encore {time}",
+    "once": "Une seule fois !"
+  },
+  "energy": {
+    "refill": "Recharger les vies",
+    "emptyCta": "Plus de vies ! Pub pour +1 ou attends",
+    "emptyHint": "Regarde une pub pour +1 vie ou attends",
+    "filled": "Vies rechargées !",
+    "filledBody": "Tes {max} vies sont prêtes, à toi de jouer !",
+    "max": "MAX",
+    "runSpent": "Vie utilisée (-1)",
+    "full": "Vies pleines",
+    "empty": "Plus de vies",
+    "next": "Prochaine vie : {time}",
+    "spent": "-1 vie  ·  reste {n}/{max}"
+  },
+  "notif": {
+    "livesBody": "Prêt pour une nouvelle partie.",
+    "dailyTitle": "Ta récompense du jour est prête",
+    "dailyBody": "Garde ta série : la récompense du jour {n} t'attend.",
+    "weeklyTitle": "Dernières 24 h du défi !",
+    "weeklyBody": "{name} — la récompense expire avec la semaine."
+  },
+  "iap": {
+    "removeAds": "Supprimer les pubs",
+    "starterPack": "Pack de départ",
+    "premium": "Débloquer Premium",
+    "premiumOn": "Premium actif ✓",
+    "premiumSoon": "Premium bientôt disponible",
+    "failed": "Échec de l'achat",
+    "price": "Prix",
+    "withPrice": "{label} — {price}",
+    "gems": "{n} gemmes"
+  },
+  "error": {
+    "connection": "Erreur de connexion",
+    "retry": "Réessayer"
+  },
+  "streak": {
+    "title": "Série de connexion",
+    "day": "Jour {n} !",
+    "dayShort": "Jour {n}",
+    "today": "Récompense du jour",
+    "tomorrow": "Reviens demain : {reward} !",
+    "rareWeapon": "+ arme rare",
+    "missed": "Un jour manqué !",
+    "aboutToBreak": "Ta série de {n} jours va se briser.\nRegarde une pub pour la sauver !",
+    "saved": "Série sauvée !",
+    "restarted": "Jour manqué, la série recommence",
+    "claimedTag": "REÇU",
+    "comeTomorrow": "Nouvelle récompense demain"
+  },
+  "welcome": {
+    "title": "Tu nous as manqué !",
+    "body": "Absent {n} jours. Voici un cadeau :"
+  },
+  "ftue": {
+    "nextRun": "Après la prochaine partie",
+    "runsLater": "Dans {n} parties",
+    "tomorrow": "Demain",
+    "daysLater": "Dans {n} jours",
+    "lockedMsg": "{name} : {when}"
+  },
+  "feature": {
+    "yukselt": {
+      "name": "Améliorer",
+      "desc": "Dépense des pièces pour devenir plus fort."
+    },
+    "haftalik": {
+      "name": "Défi hebdo",
+      "desc": "Termine-le cette semaine, gagne un cosmétique."
+    },
+    "koleksiyon": {
+      "name": "Collection",
+      "desc": "Débloque des armes, elles deviennent des cartes."
+    },
+    "enerji": {
+      "name": "Vies",
+      "desc": "Chaque partie coûte 1 vie, +1 toutes les 30 min."
+    },
+    "gunluk": {
+      "name": "Récompense du jour",
+      "desc": "Connecte-toi chaque jour, gros lot au jour 7."
+    },
+    "gorevler": {
+      "name": "Quêtes",
+      "desc": "Termine les quêtes, gagne des gemmes."
+    },
+    "battlepass": {
+      "name": "Passe de combat",
+      "desc": "Récompenses de saison : chaque partie donne de l'XP."
+    },
+    "gacha": {
+      "name": "Coffre",
+      "desc": "Ouvre des coffres : pièces, gemmes, fragments. Le 1er gratuit !"
+    },
+    "karakter": {
+      "name": "Personnages",
+      "desc": "Débloque des persos au style unique."
+    },
+    "harita": {
+      "name": "Carte",
+      "desc": "Explore les chapitres, 3 étoiles par niveau."
+    }
+  },
+  "challenge": {
+    "title": "Défi",
+    "intro": "Nouveau : Défi\nhebdo !",
+    "win": "gagne :",
+    "specialCosmetic": "cosmétique spécial",
+    "deadline": "Termine en {n} jours, sinon c'est perdu !",
+    "daysLeft": "Encore {n} jours",
+    "hoursLeft": "Dernières {n} h !",
+    "onlyThisWeek": "Récompense cette semaine seulement !",
+    "weekReward": "Récompense de la semaine",
+    "cosmeticThisWeek": "Cosmétique · cette semaine",
+    "claimed": "Récompense hebdo reçue ✓",
+    "worn": "{name} équipé !",
+    "yourCosmetics": "Tes cosmétiques"
+  },
+  "quests": {
+    "title": "Quêtes du jour",
+    "newIn": "Nouvelles quêtes dans {time}",
+    "resetIn": "Renouvelé dans {time}",
+    "bonusReady": "Bonus du jour prêt !",
+    "bonusClaimed": "Bonus du jour reçu ✓",
+    "claimFirst": "Récupère d'abord les quêtes",
+    "completeAll": "Tout terminer",
+    "bonus": "Bonus : {reward}",
+    "unitMin": "min"
+  },
+  "time": {
+    "hm": "{h} h {m} min",
+    "dhm": "{d} j {h} h {m} min"
+  },
+  "quest": {
+    "run_3": "Termine 3 parties",
+    "kill_10": "Bats 10 ennemis",
+    "boss_1": "Bats 1 boss",
+    "upgrade_2": "Achète 2 améliorations",
+    "ad_1": "Regarde 1 pub",
+    "play_5m": "Joue 5 minutes",
+    "weapon_new": "Essaie une nouvelle arme",
+    "unlock_1": "Débloque 1 objet",
+    "cards_3": "Choisis 3 cartes",
+    "char_1": "Change de perso",
+    "g_run": "Termine 3 parties",
+    "g_oldur": "Bats 10 ennemis",
+    "g_boss": "Bats 1 boss",
+    "h_run": "Termine 15 parties",
+    "h_oldur": "Bats 1000 ennemis",
+    "h_boss": "Bats 7 boss"
+  },
+  "weekly": {
+    "boss_10": "Bats 10 boss cette semaine",
+    "run_20": "Termine 20 parties cette semaine",
+    "weapons_5": "Utilise 5 armes cette semaine",
+    "kill_50": "Bats 50 ennemis cette semaine"
+  },
+  "cosmetic": {
+    "altin_zirh": "Armure dorée",
+    "kizil_pelerin": "Cape écarlate",
+    "neon_aura": "Aura néon",
+    "golge": "Ombre",
+    "ates_aurasi": "Aura de feu",
+    "buz_zirhi": "Armure de glace",
+    "yildiz_tozu": "Poussière d'étoiles",
+    "efsane_ejder": "Dragon légendaire",
+    "deniz_kopugu": "Écume de mer",
+    "mercan_zirh": "Armure de corail",
+    "magara_isigi": "Lueur des grottes",
+    "cukur_parlamasi": "Lueur abyssale",
+    "antik_altin": "Or antique",
+    "altin_skin": "Skin doré",
+    "gumus_skin": "Skin argenté",
+    "neon_skin": "Skin néon",
+    "karanlik_skin": "Skin sombre",
+    "ates_izi": "Traînée de feu",
+    "buz_izi": "Traînée de glace",
+    "zehir_izi": "Traînée toxique",
+    "yildiz_izi": "Traînée d'étoiles",
+    "dalga_izi": "Vague",
+    "kum_izi": "Sable",
+    "mercan_izi": "Corail",
+    "kopuk_izi": "Écume",
+    "konfeti": "Confettis",
+    "balon": "Ballons",
+    "yildiz_yagmuru": "Pluie d'étoiles",
+    "tsunami_zafer": "Tsunami",
+    "kozmik_isik": "Lumière cosmique",
+    "zaman_tozu": "Poussière du temps",
+    "atlantis_taci": "Couronne d'Atlantide"
+  },
+  "gem_shop_title": "Acheter des gemmes",
+  "shop": {
+    "balance": "Tes gemmes",
+    "bonus": "+{n} bonus",
+    "popular": "Populaire",
+    "bestValue": "Meilleure offre",
+    "added": "{n} gemmes ajoutées !",
+    "failed": "Échec de l'achat, réessaie",
+    "reason": {
+      "iptal": "Annulé",
+      "hata": "Erreur du store",
+      "magaza_yok": "Store inaccessible",
+      "urun_yok": "Article indisponible",
+      "beklemede": "En attente d'approbation"
+    },
+    "separately": "Séparément :",
+    "now": "Maintenant : {price}"
+  },
+  "starter": {
+    "valueLine": "Ce pack vaut {value} !",
+    "onlyNow": "Maintenant {price}",
+    "title": "Rien que pour toi",
+    "discount": "Pack de départ — -{n} % !",
+    "rareWeapon": "Arme rare",
+    "coin2x": "3 jours de pièces x2",
+    "buyNow": "Acheter",
+    "later": "Plus tard",
+    "oneTime": "Unique · encore {time}",
+    "boostActive": "Pack de départ : pièces x2"
+  },
+  "noads": {
+    "active": "Sans pub activé ✓",
+    "note": "Les pubs récompensées restent optionnelles"
+  },
+  "bp": {
+    "seasonName": "Saison {n}",
+    "daysLeft": "Encore {n} jours",
+    "levelXp": "Palier {n}  ·  {xp}/{need} XP",
+    "maxLevel": "Palier max !",
+    "endingTitle": "Fin de saison !",
+    "endingBody": "Encore {n} jours — récupère tes récompenses.",
+    "goTo": "Voir le passe",
+    "seasonEndedBody": "Récompenses ajoutées. Tes cosmétiques restent à toi !",
+    "newSeason": "La saison {n} commence !",
+    "premiumPitch": "Voie premium : {kz} cosmétiques (1 légendaire) · {coin} pièces · {gem} gemmes · {shard} fragments",
+    "legendary": "Légendaire",
+    "cosmetic": "Cosmétique",
+    "seasonLevel": "Saison {s}  ·  Palier {n}/{max}",
+    "free": "Gratuit",
+    "premium": "Premium",
+    "locked": "VERROUILLÉ"
+  },
+  "hud": {
+    "score": "Score",
+    "next": "Suivant",
+    "lvlShort": "Nv {n}"
+  },
+  "map": {
+    "chapter": "Chapitre {n}",
+    "levelTitle": "Chapitre {ch} · Niveau {n}",
+    "star1": "Termine le niveau",
+    "star2": "Termine en moins de {sn} s",
+    "star3": "Subis moins de {n} dégâts",
+    "boss": "Boss : {name}",
+    "bossLevel": "Boss du chapitre : {name}",
+    "locked": "Termine d'abord le niveau précédent",
+    "chapterLocked": "Débloqué après le chapitre {n}",
+    "chapterDone": "Chapitre terminé !",
+    "nextUnlocked": "Nouveau chapitre : {name}",
+    "goNext": "Aller au chapitre {n}",
+    "starReward": "Récompense {n} étoiles !",
+    "best": "Record :",
+    "diff": {
+      "kolay": "Facile",
+      "orta": "Moyen",
+      "zor": "Difficile",
+      "cok_zor": "Très difficile",
+      "efsanevi": "Légendaire",
+      "kabus": "Cauchemar",
+      "imkansiz": "Impossible",
+      "final": "Final"
+    },
+    "cond": {
+      "done": "Terminé",
+      "notDone": "Non terminé",
+      "time": "Temps {v} s (objectif {h})",
+      "damage": "Dégâts {v} (objectif {h})"
+    },
+    "totalStarReward": "Récompense {n} ★ !",
+    "eliteBoss": "Boss d'élite : {name}"
+  },
+  "rarity": {
+    "common": "Commun",
+    "rare": "Rare",
+    "epic": "Épique",
+    "legendary": "Légendaire"
+  },
+  "char": {
+    "details": "Voir",
+    "level": "Niveau {n}",
+    "tabLevel": "Niveau",
+    "tabStars": "Étoiles",
+    "tabSkills": "Talents",
+    "hp": "Santé",
+    "damage": "Dégâts",
+    "speed": "Vitesse",
+    "xp": "{xp}/{need} XP",
+    "maxLevel": "Niveau max !",
+    "levelUpPieces": "Monter — {n} fragments",
+    "pieces": "Fragments : {n}",
+    "m10": "Niveau 10 : emplacement spécial (4e talents)",
+    "m20": "Niveau 20 : toutes stats +10 %",
+    "m30": "Niveau 30 : ultimes",
+    "starUp": "Monter d'étoile",
+    "starNeed": "{n}/{need} fragments",
+    "starBonus": "Chaque étoile : stats +5 %",
+    "star5": "5e étoile : look doré",
+    "maxStars": "Étoiles max !",
+    "branch": {
+      "attack": "Attaque",
+      "defense": "Défense",
+      "utility": "Utilité"
+    },
+    "skillLevel": "Niveau {n}/3",
+    "lock": {
+      "onceki": "Débloque d'abord le talent précédent",
+      "seviye10": "Débloqué au niveau 10",
+      "seviye30": "Débloqué au niveau 30 (ultime)",
+      "maks": "Au max ✓",
+      "seviye25": "Débloqué au niveau 25"
+    },
+    "payGem": "{n} gemmes",
+    "payPieces": "{n} frag.",
+    "notEnough": "Insuffisant",
+    "levelUp": "{name} passe niveau {n} !",
+    "starUpDone": "{n} étoiles !",
+    "tabSignature": "Signature",
+    "savasci": "Guerrier",
+    "okcu": "Archer",
+    "buyucu": "Mage",
+    "ninja": "Ninja",
+    "robot": "Robot",
+    "denizci": "Marin",
+    "balikci": "Pêcheur",
+    "deniz_kizi": "Sirène",
+    "yosun_adam": "Homme-algue",
+    "yengec_adam": "Homme-crabe",
+    "ahtapot": "Pieuvre",
+    "deniz_ejderi": "Dragon des mers"
+  },
+  "skill": {
+    "a1": {
+      "name": "Frappe vive",
+      "desc": "+10 % dégâts par niveau"
+    },
+    "a2": {
+      "name": "Tir rapide",
+      "desc": "+15 % cadence par niveau"
+    },
+    "a3": {
+      "name": "Coup critique",
+      "desc": "10 % de chance par niveau de dégâts x2"
+    },
+    "a4": {
+      "name": "Explosion",
+      "desc": "Les ennemis vaincus infligent 12 × niveau autour"
+    },
+    "a5": {
+      "name": "Ultime : Tsunami",
+      "desc": "Frappe régulièrement tous les ennemis à l'écran"
+    },
+    "d1": {
+      "name": "Corps robuste",
+      "desc": "+20 % santé par niveau"
+    },
+    "d2": {
+      "name": "Armure",
+      "desc": "5 % de dégâts en moins par niveau"
+    },
+    "d3": {
+      "name": "Régénération",
+      "desc": "Régénère par seconde une santé égale au niveau"
+    },
+    "d4": {
+      "name": "Bouclier",
+      "desc": "Un bouclier absorbe un coup ; recharge plus vite par niveau"
+    },
+    "d5": {
+      "name": "Ultime : Invincible",
+      "desc": "3 s d'invincibilité sous 30 % de santé"
+    },
+    "u1": {
+      "name": "Agilité",
+      "desc": "+10 % vitesse par niveau"
+    },
+    "u2": {
+      "name": "Aimant",
+      "desc": "Portée d'XP +25 % par niveau"
+    },
+    "u3": {
+      "name": "Chasseur de trésors",
+      "desc": "+10 % pièces par niveau"
+    },
+    "u4": {
+      "name": "Carte bonus",
+      "desc": "+1 carte au départ par niveau"
+    },
+    "u5": {
+      "name": "Ultime : Vortex",
+      "desc": "Attire régulièrement toute l'XP de la carte"
+    },
+    "a6": {
+      "name": "Coup fatal",
+      "desc": "3 / 4 / 5 % de tuer net (boss : 1 % pour 15 % des PV)"
+    },
+    "d6": {
+      "name": "Régénération",
+      "desc": "+2 / +3,5 / +5 santé par seconde"
+    },
+    "u6": {
+      "name": "Coffre au trésor",
+      "desc": "1 pièce tous les 10 / 8 / 6 ennemis"
+    }
+  },
+  "sig": {
+    "kalkan_duvari": {
+      "name": "Mur de boucliers",
+      "desc": "Aucun dégât pendant {sure} s"
+    },
+    "coklu_ok": {
+      "name": "Tir multiple",
+      "desc": "3 flèches par tir pendant {sure} s"
+    },
+    "zincirleme": {
+      "name": "Frappe en chaîne",
+      "desc": "Pendant {sure} s chaque coup touche 3 ennemis"
+    },
+    "golge_adim": {
+      "name": "Pas de l'ombre",
+      "desc": "Traverse les ennemis pendant {sure} s"
+    },
+    "asiri_yukleme": {
+      "name": "Surcharge",
+      "desc": "Dégâts x2 pendant {sure} s"
+    },
+    "cooldown": "Recharge : {n} s",
+    "levels": "Recharge (niveau 1 / 2 / 3) : {a} · {b} · {c} s",
+    "locked": "Débloqué au niveau 15",
+    "howTo": "Touche le bouton en bas à gauche pendant la partie",
+    "hazine_dalgasi": {
+      "name": "Vague au trésor",
+      "desc": "Pendant {sure} s les pièces viennent à toi, valeur x2"
+    },
+    "buyuk_av": {
+      "name": "Belle prise",
+      "desc": "Attire toute l'XP, XP x2 pendant {sure} s"
+    },
+    "siren_sarkisi": {
+      "name": "Chant des sirènes",
+      "desc": "Pendant {sure} s les ennemis sont charmés et n'attaquent pas"
+    },
+    "kok_salma": {
+      "name": "Prendre racine",
+      "desc": "Pendant {sure} s −50 % de dégâts et régénération"
+    },
+    "kiskac": {
+      "name": "Pince",
+      "desc": "Pendant {sure} s tu broies les ennemis proches"
+    },
+    "murekkep": {
+      "name": "Nuage d'encre",
+      "desc": "Invulnérable {sure} s, ennemis proches empoisonnés"
+    },
+    "tsunami": {
+      "name": "Tsunami",
+      "desc": "Une vague géante frappe et repousse tout l'écran"
+    }
+  },
+  "weapon": {
+    "alev_topu": "Boule de feu",
+    "buz_oku": "Flèche de glace",
+    "yildirim": "Foudre",
+    "zehir_bulutu": "Nuage toxique",
+    "kara_delik": "Trou noir",
+    "alev_bumerangi": "Boomerang de feu",
+    "buz_firtinasi": "Tempête de glace",
+    "kara_zehir": "Venin noir",
+    "tabanca": "Pistolet",
+    "yay": "Arc",
+    "asa": "Bâton",
+    "shuriken": "Shuriken",
+    "lazer": "Laser",
+    "bumerang": "Boomerang",
+    "tas_atici": "Lance-pierres",
+    "uc_disli_yaba": "Fourche trident",
+    "balik_kilcigi": "Arête de poisson",
+    "asit_siringasi": "Seringue acide",
+    "cift_bumerang": "Double boomerang",
+    "su_tabancasi": "Pistolet à eau",
+    "lav_firlatici": "Lance-lave",
+    "ses_dalgasi": "Onde sonore",
+    "mercan_mizragi": "Lance de corail",
+    "zaman_bukumu": "Distorsion temporelle",
+    "kiyamet": "Apocalypse",
+    "deniz_ejderi_nefesi": "Souffle du dragon des mers"
+  },
+  "wdesc": {
+    "tabanca": "Arme de base : tire sur l'ennemi le plus proche",
+    "bumerang": "Tourne autour de toi, touche plusieurs ennemis",
+    "alev_topu": "Lent mais explosif et puissant",
+    "buz_oku": "Transperce et ralentit",
+    "yildirim": "Dégâts en chaîne d'ennemi en ennemi",
+    "zehir_bulutu": "Nuage toxique sur la cible : dégâts de zone",
+    "kara_delik": "Aspire les ennemis et les écrase",
+    "alev_bumerangi": "Brûle en tournant",
+    "buz_firtinasi": "Foudre en chaîne glaçante",
+    "kara_zehir": "Aspire et empoisonne",
+    "tas_atici": "Lent mais gros dégâts sur une cible",
+    "uc_disli_yaba": "Mêlée : balaie devant toi et repousse",
+    "balik_kilcigi": "Très rapide, 3 arêtes à la fois",
+    "asit_siringasi": "Empoisonne et ralentit",
+    "cift_bumerang": "Deux boomerangs tournent autour de toi",
+    "su_tabancasi": "Tir rapide qui repousse",
+    "lav_firlatici": "Dégâts de zone + brûlure",
+    "ses_dalgasi": "Onde en cône : repousse et étourdit",
+    "mercan_mizragi": "Grosse perforation : jusqu'à 5 ennemis",
+    "zaman_bukumu": "Ennemis autour de toi ralentis de 50 %",
+    "kiyamet": "Dégâts énormes à tout l'écran toutes les 30 s",
+    "deniz_ejderi_nefesi": "Feu + eau : souffle continu en cône"
+  },
+  "evo": {
+    "t1": "Éclat : nouveau look, +20 % dégâts",
+    "tabanca": {
+      "2": "Balles perforantes",
+      "3": "Balles explosives (zone)",
+      "4": "Ultime : tir triple",
+      "1": "Éclat : nouveau look, +20 % dégâts"
+    },
+    "bumerang": {
+      "1": "Double boomerang",
+      "2": "Rotation +50 %",
+      "3": "Frappe aussi au retour",
+      "4": "4 boomerangs + explosion"
+    },
+    "alev_topu": {
+      "1": "Traînée de feu",
+      "2": "Zone d'explosion +50 %",
+      "3": "Dégâts de brûlure (DoT)",
+      "4": "Pluie de météores : 3 boules à la fois"
+    },
+    "buz_oku": {
+      "1": "Durée du ralentissement +50 %",
+      "2": "20 % de chance de gel",
+      "3": "Les ennemis gelés explosent (zone)",
+      "4": "Tempête de glace : couvre l'écran"
+    },
+    "yildirim": {
+      "1": "Saute sur 2 ennemis",
+      "2": "Saute sur 3 ennemis",
+      "3": "20 % choc : l'ennemi n'attaque pas",
+      "4": "Tempête en chaîne : saute sur 5"
+    },
+    "zehir_bulutu": {
+      "1": "Zone +30 %",
+      "2": "Dégâts de poison +50 %",
+      "3": "Le poison se propage entre ennemis",
+      "4": "Nuage mortel : couvre l'écran"
+    },
+    "kara_delik": {
+      "1": "Attraction +50 %",
+      "2": "Les ennemis aspirés subissent des dégâts",
+      "3": "Explosion à la fin (zone)",
+      "4": "Supergravité : aspire tout l'écran"
+    },
+    "tas_atici": {
+      "1": "Pierre rapide",
+      "2": "Pierre étourdissante",
+      "3": "Explosion de roche (zone)",
+      "4": "Pluie de pierres : tir triple"
+    },
+    "uc_disli_yaba": {
+      "1": "Balayage large",
+      "2": "Gros recul",
+      "3": "Longue fourche",
+      "4": "Double estoc"
+    },
+    "balik_kilcigi": {
+      "1": "Tir à cinq",
+      "2": "Arêtes perforantes",
+      "3": "Arêtes venimeuses",
+      "4": "Tempête d'arêtes : 40 % plus vite"
+    },
+    "asit_siringasi": {
+      "1": "Acide puissant",
+      "2": "Éclaboussure acide (zone)",
+      "3": "L'acide se propage",
+      "4": "Triple seringue"
+    },
+    "cift_bumerang": {
+      "1": "Rotation +30 %",
+      "2": "Aller-retour",
+      "3": "Quatre boomerangs",
+      "4": "Boomerangs enflammés"
+    },
+    "su_tabancasi": {
+      "1": "Pression : recul +50 %",
+      "2": "Les ennemis mouillés ralentissent",
+      "3": "Jet : transperce",
+      "4": "Lance : triple jet"
+    },
+    "lav_firlatici": {
+      "1": "Explosion +30 %",
+      "2": "Laisse une flaque de lave",
+      "3": "Lave fondante : brûlure +80 %",
+      "4": "Volcan : 3 cibles à la fois"
+    },
+    "ses_dalgasi": {
+      "1": "Onde large",
+      "2": "Étourdissement long",
+      "3": "Écho lointain",
+      "4": "Onde de choc : 360°"
+    },
+    "mercan_mizragi": {
+      "1": "Perforation accrue",
+      "2": "Épine de corail (poison)",
+      "3": "Éclate à chaque coup",
+      "4": "Pluie de lances : triple"
+    },
+    "zaman_bukumu": {
+      "1": "Zone +30 %",
+      "2": "Gel du temps : 8 %",
+      "3": "Usure du temps : dégâts x2",
+      "4": "Arrêt du temps : 2 s toutes les 12 s"
+    },
+    "kiyamet": {
+      "1": "Plus fréquent : −15 %",
+      "2": "Ruine : dégâts +50 %",
+      "3": "Pluie de cendres : brûlure",
+      "4": "Dernier jour : −30 %"
+    },
+    "deniz_ejderi_nefesi": {
+      "1": "Cône large",
+      "2": "Souffle ardent : brûlure",
+      "3": "Long souffle",
+      "4": "Tempête de vapeur : ralentit, +30 %"
+    }
+  },
+  "wpn": {
+    "levelOf": "Niveau {n}/20",
+    "at5": "Au Nv 5",
+    "at10": "Au Nv 10",
+    "at15": "Au Nv 15",
+    "at20": "Au Nv 20",
+    "levelsAvailable": "{n} niveaux disponibles",
+    "effect": "Effet spécial",
+    "noEffect": "aucun (1re évolution au Nv 5)",
+    "piecesLevel": "Fragments : {n}/{need} (niveau suivant)",
+    "piecesEvo": "{n}/{need} fragments (pour évoluer)",
+    "newEvo": "NOUVELLE ÉVOLUTION : {name} !",
+    "select": {
+      "locked": "Débloqué au niveau 10",
+      "title": "Équipement",
+      "main": "Arme principale",
+      "secondary": "Arme secondaire",
+      "secondaryLater": "Arrive au niveau 10 de la partie",
+      "secondaryReady": "Perso Nv 10+ : active dès le départ",
+      "none": "Vide",
+      "start": "Commencer",
+      "hint": "Touche un emplacement puis une arme"
+    },
+    "level": "Niveau {n}/{cap}",
+    "damage": "Dégâts",
+    "fireRate": "Cadence",
+    "range": "Portée",
+    "perSec": "/s",
+    "levelUp": "Monter — {n} fragments",
+    "evolve": "Évoluer — {n} fragments",
+    "evolved": "Évolution {n} !",
+    "capReached": "Plafond niv. {n} : évolue pour continuer",
+    "maxEvo": "Forme ultime !",
+    "fusion": "Fusion",
+    "fuse": "Fusionner",
+    "fusionOnly": "Uniquement par fusion",
+    "owned": "Possédé ✓"
+  },
+  "col": {
+    "tabWeapons": "Armes",
+    "tabFusion": "Fusion",
+    "characters": "Personnages",
+    "weapons": "Armes",
+    "selected": "ÉQUIPÉ",
+    "orAds": "ou ▶ {n}/{max}",
+    "shards": "{n}/{max} fragments",
+    "newCharsIn": "Nouveaux persos : {when}",
+    "openChest": "Ouvrir · {cost}",
+    "free": "GRATUIT",
+    "odds": "Chances : {list}",
+    "hint": "Tu joues le perso équipé ; les armes deviennent des cartes.",
+    "howUnlock": "Comment le débloquer ?",
+    "gemsNeeded": "{n} gemmes requises",
+    "tabCosmetics": "Cosmétiques"
+  },
+  "fusion": {
+    "req": "Requis : {a} + {b} Nv {lvl} (Évo {evo}) · {parca} fragments · {gem} gemmes",
+    "owned": "Débloqué ✓"
+  },
+  "upgrade": {
+    "damage": {
+      "name": "Dégâts",
+      "desc": "+5 dégâts par niveau"
+    },
+    "max_hp": {
+      "name": "Santé",
+      "desc": "+10 santé max par niveau"
+    },
+    "start_bonus": {
+      "name": "Carte de départ",
+      "desc": "+1 carte au départ par niveau"
+    },
+    "level": "Niveau {n}/{max}  ·  actuel +{v}",
+    "max": "MAX",
+    "noCoins": "Pas assez de pièces",
+    "short": "Nv {n}/{max} · {v}",
+    "krit_sans": {
+      "name": "Chance critique",
+      "desc": "+2 % de critique par niveau"
+    },
+    "krit_hasar": {
+      "name": "Dégâts critiques",
+      "desc": "+10 % dégâts critiques par niveau"
+    },
+    "hareket_hizi": {
+      "name": "Vitesse",
+      "desc": "+3 % de vitesse par niveau"
+    },
+    "xp_kazanim": {
+      "name": "Gain d'XP",
+      "desc": "+5 % d'XP par niveau"
+    },
+    "coin_kazanim": {
+      "name": "Gain de pièces",
+      "desc": "+5 % de pièces par niveau"
+    },
+    "baslangic_cani": {
+      "name": "Bouclier de départ",
+      "desc": "+10 santé bonus (bouclier) par niveau au départ"
+    },
+    "baslangic_silah": {
+      "name": "Niveau d'arme initial",
+      "desc": "Les armes démarrent +1 niveau par niveau"
+    },
+    "ates_hizi": {
+      "name": "Cadence",
+      "desc": "+5 % de cadence par niveau"
+    },
+    "mermi_hizi": {
+      "name": "Vitesse des projectiles",
+      "desc": "+10 % de vitesse par niveau"
+    },
+    "menzil": {
+      "name": "Portée",
+      "desc": "+5 % de portée par niveau"
+    },
+    "sans": {
+      "name": "Chance",
+      "desc": "+5 % de butin par niveau"
+    },
+    "altin_sans": {
+      "name": "Chance dorée",
+      "desc": "+10 % de butin de boss par niveau"
+    }
+  },
+  "cos": {
+    "title": "Cosmétiques",
+    "owned": "Possédés : {n} / {max}",
+    "cat": {
+      "hepsi": "Tout",
+      "aura": "Aura",
+      "skin": "Skin",
+      "silahIzi": "Traînée",
+      "ayakIzi": "Empreintes",
+      "zafer": "Victoire"
+    },
+    "equip": "Équiper",
+    "equipped": "Équipé",
+    "cond": {
+      "stars": "{n} ★ sur la carte",
+      "chapter": "Chapitre {n} : {s} ★",
+      "bpPremium": "Passe premium Nv {n}",
+      "bpFree": "Passe Nv {n}",
+      "chest": "Dans les coffres",
+      "weekly": "Défi hebdo"
+    }
+  },
+  "boss": {
+    "phase": "{name} — Phase {n} !",
+    "reborn": "Renaît de ses cendres !"
+  },
+  "eq": {
+    "title": "Équipement",
+    "menu": "Équipement",
+    "noSet": "Pas de bonus d'ensemble : équipe 2 pièces",
+    "total": "Bonus total",
+    "inventory": "Inventaire",
+    "empty": "Pas encore d'équipement. Il tombe en partie, sur les boss et en quêtes.",
+    "equippedShort": "Équipé",
+    "level": "Niveau {n}/10",
+    "setOf": "Ensemble : {name}",
+    "copies": "Même objet {n}/3",
+    "equip": "Équiper",
+    "unequip": "Retirer",
+    "upgrade": "Améliorer",
+    "needCopies": "Il faut 3 objets identiques",
+    "upgraded": "Équipement niveau {n} !",
+    "hp": "Santé",
+    "damage": "Dégâts",
+    "speed": "Vitesse",
+    "crit": "Critique",
+    "critDmg": "Dégâts critiques",
+    "slot": {
+      "helmet": "Casque",
+      "armor": "Armure",
+      "gloves": "Gants",
+      "boots": "Bottes",
+      "necklace": "Collier",
+      "ring": "Anneau"
+    },
+    "reward": "Équipement {r}",
+    "revived": "Ensemble Atlantide : ressuscité !"
+  },
+  "run": {
+    "equipment": "Nouvel équipement : {list}"
+  },
+  "eqset": {
+    "mercan_muhafiz": "Gardien de corail",
+    "dalga_avcisi": "Chasseur de vagues",
+    "derin_akinti": "Courant profond",
+    "firtina": "Tempête",
+    "atlantis": "Atlantide",
+    "kozmik": "Cosmique"
+  },
+  "gacha": {
+    "title": "Coffres",
+    "menu": "Coffres",
+    "chest": {
+      "common": "Coffre commun",
+      "rare": "Coffre rare",
+      "epic": "Coffre épique",
+      "legendary": "Coffre légendaire"
+    },
+    "inc": {
+      "pieces": "{n} fragments de perso",
+      "char": "{p} % nouveau perso",
+      "charSure": "Nouveau perso garanti",
+      "wpn": "{p} % nouvelle arme",
+      "wpnSure": "Nouvelle arme garantie",
+      "eq": "{p} % équipement {r}"
+    },
+    "pity": "Garantie : {n}/{max} (encore {k}) · {odul}",
+    "pityChar": "nouveau perso",
+    "pityEq": "équipement légendaire",
+    "pityHit": "GARANTIE",
+    "open": "Ouvrir",
+    "open10": "Ouvrir 10x",
+    "notEnough": "Solde insuffisant : il faut {n} {cur}",
+    "new": "NOUVEAU !",
+    "odds": "Les chances figurent sur chaque coffre. Le compteur repart à zéro au gain rare.",
+    "card": {
+      "pieces": "{n} fragments",
+      "wpnPieces": "{n} frag. d'arme"
+    },
+    "kind": {
+      "parca": "Fragments",
+      "yildizParca": "Fragments d'étoile",
+      "karakter": "Personnage",
+      "silah": "Arme",
+      "silahParca": "Frag. d'arme",
+      "ekipman": "Équipement"
+    }
+  }
+}

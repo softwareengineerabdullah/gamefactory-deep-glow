@@ -1,0 +1,10 @@
+{
+  "_not": "Hurda araba tanımları. sprite: preload anahtarı · repairSec: istasyon seviye 1'de tamir süresi · reward: seviye 1'de coin. Zorlaştıkça kazanç artar.",
+  "cars": [
+    { "id": "sedan",  "ad": "Paslı Sedan",        "sprite": "car",        "repairSec": 3, "reward": 50,  "tint": "0x8c7b6b" },
+    { "id": "pickup", "ad": "Kırık Kamyonet",     "sprite": "car-pickup", "repairSec": 4, "reward": 80,  "tint": "0x8c7b6b" },
+    { "id": "sports", "ad": "Yanmış Spor Araba",  "sprite": "car-sports", "repairSec": 5, "reward": 110, "tint": "0x4a4040" },
+    { "id": "suv",    "ad": "Çamurlu SUV",        "sprite": "car-suv",    "repairSec": 6, "reward": 150, "tint": "0x7a6244" },
+    { "id": "bus",    "ad": "Hurda Otobüs",       "sprite": "car-bus",    "repairSec": 8, "reward": 200, "tint": "0x8c7b6b" }
+  ]
+}
